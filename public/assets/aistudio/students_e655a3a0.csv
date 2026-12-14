@@ -1,0 +1,101 @@
+student_id,student_name,email_demo,course,year_of_study,cgpa,career_interest,self_reported_level
+STU0001,Aarav Sharma,student001@example.com,B.Tech AI & DS,1,8.83,Data Analytics,Advanced
+STU0002,Ananya Patel,student002@example.com,B.Sc Computer Science,2,7.39,Artificial Intelligence,Beginner
+STU0003,Rohan Verma,student003@example.com,B.Tech AI & DS,1,9.19,Business Analytics,Advanced
+STU0004,Priya Singh,student004@example.com,MCA,1,8.5,Software Development,Intermediate
+STU0005,Ishita Joshi,student005@example.com,B.Tech CSE,1,5.9,Data Analytics,Beginner
+STU0006,Aditya Rao,student006@example.com,B.Tech IT,1,9.7,Software Development,Beginner
+STU0007,Neha Gupta,student007@example.com,B.Tech AI & DS,4,8.77,Artificial Intelligence,Intermediate
+STU0008,Kabir Khan,student008@example.com,MCA,3,8.88,Data Analytics,Beginner
+STU0009,Sana Shaikh,student009@example.com,B.Tech AI & DS,4,6.05,Web Development,Intermediate
+STU0010,Arjun Nair,student010@example.com,B.Tech IT,2,7.44,Web Development,Beginner
+STU0011,Meera Iyer,student011@example.com,B.Tech CSE,4,7.09,Data Analytics,Intermediate
+STU0012,Dev Shah,student012@example.com,B.Sc Computer Science,3,9.49,Data Analytics,Advanced
+STU0013,Kavya Reddy,student013@example.com,BCA,1,8.27,Cybersecurity,Beginner
+STU0014,Rahul Das,student014@example.com,MCA,3,9.04,Business Analytics,Advanced
+STU0015,Aditi Kulkarni,student015@example.com,B.Sc Computer Science,2,7.41,Business Analytics,Beginner
+STU0016,Vikram Mehta,student016@example.com,B.Tech CSE,2,6.48,Web Development,Beginner
+STU0017,Simran Kaur,student017@example.com,B.Tech IT,1,7.88,Cybersecurity,Intermediate
+STU0018,Omkar Pawar,student018@example.com,BCA,3,5.77,Artificial Intelligence,Intermediate
+STU0019,Tanvi Deshmukh,student019@example.com,B.Sc Computer Science,2,9.06,Business Analytics,Intermediate
+STU0020,Yash Jain,student020@example.com,B.Tech AI & DS,1,8.22,Software Development,Advanced
+STU0021,Student 021,student021@example.com,B.Tech IT,2,8.76,Artificial Intelligence,Intermediate
+STU0022,Student 022,student022@example.com,BCA,3,7.02,Business Analytics,Advanced
+STU0023,Student 023,student023@example.com,MCA,2,9.67,Business Analytics,Intermediate
+STU0024,Student 024,student024@example.com,B.Tech CSE,2,9.34,Data Analytics,Intermediate
+STU0025,Student 025,student025@example.com,BCA,3,8.85,Data Analytics,Beginner
+STU0026,Student 026,student026@example.com,MCA,3,6.34,Artificial Intelligence,Advanced
+STU0027,Student 027,student027@example.com,BCA,4,7.51,Business Analytics,Intermediate
+STU0028,Student 028,student028@example.com,B.Tech IT,3,5.69,Artificial Intelligence,Beginner
+STU0029,Student 029,student029@example.com,B.Tech AI & DS,3,6.16,Business Analytics,Advanced
+STU0030,Student 030,student030@example.com,BCA,4,8.44,Web Development,Beginner
+STU0031,Student 031,student031@example.com,B.Tech IT,4,8.7,Data Analytics,Beginner
+STU0032,Student 032,student032@example.com,B.Tech CSE,2,9.66,Business Analytics,Beginner
+STU0033,Student 033,student033@example.com,B.Tech AI & DS,4,6.9,Software Development,Beginner
+STU0034,Student 034,student034@example.com,BCA,4,7.09,Software Development,Intermediate
+STU0035,Student 035,student035@example.com,MCA,3,7.52,Software Development,Beginner
+STU0036,Student 036,student036@example.com,B.Tech AI & DS,1,6.31,Business Analytics,Advanced
+STU0037,Student 037,student037@example.com,B.Sc Computer Science,3,6.06,Data Analytics,Intermediate
+STU0038,Student 038,student038@example.com,BCA,2,7.55,Cybersecurity,Beginner
+STU0039,Student 039,student039@example.com,B.Tech AI & DS,3,6.48,Software Development,Beginner
+STU0040,Student 040,student040@example.com,MCA,1,8.38,Business Analytics,Intermediate
+STU0041,Student 041,student041@example.com,B.Tech AI & DS,2,7.38,Artificial Intelligence,Intermediate
+STU0042,Student 042,student042@example.com,B.Tech IT,1,9.08,Software Development,Intermediate
+STU0043,Student 043,student043@example.com,BCA,1,8.51,Data Analytics,Intermediate
+STU0044,Student 044,student044@example.com,B.Sc Computer Science,2,6.84,Data Analytics,Beginner
+STU0045,Student 045,student045@example.com,MCA,1,9.08,Data Analytics,Advanced
+STU0046,Student 046,student046@example.com,BCA,1,8.96,Software Development,Beginner
+STU0047,Student 047,student047@example.com,B.Tech IT,4,7.17,Software Development,Beginner
+STU0048,Student 048,student048@example.com,B.Sc Computer Science,4,6.74,Artificial Intelligence,Advanced
+STU0049,Student 049,student049@example.com,B.Tech AI & DS,2,8.43,Business Analytics,Intermediate
+STU0050,Student 050,student050@example.com,BCA,3,6.1,Cybersecurity,Advanced
+STU0051,Student 051,student051@example.com,BCA,1,6.36,Artificial Intelligence,Beginner
+STU0052,Student 052,student052@example.com,B.Tech CSE,3,5.53,Data Analytics,Advanced
+STU0053,Student 053,student053@example.com,MCA,2,8.88,Software Development,Beginner
+STU0054,Student 054,student054@example.com,B.Tech CSE,1,8.36,Business Analytics,Advanced
+STU0055,Student 055,student055@example.com,B.Tech CSE,2,8.53,Data Analytics,Beginner
+STU0056,Student 056,student056@example.com,B.Sc Computer Science,1,8.86,Software Development,Beginner
+STU0057,Student 057,student057@example.com,B.Sc Computer Science,4,7.47,Artificial Intelligence,Advanced
+STU0058,Student 058,student058@example.com,B.Tech IT,4,7.95,Artificial Intelligence,Intermediate
+STU0059,Student 059,student059@example.com,BCA,2,6.1,Data Analytics,Beginner
+STU0060,Student 060,student060@example.com,B.Tech AI & DS,4,5.99,Web Development,Intermediate
+STU0061,Student 061,student061@example.com,BCA,4,8.37,Business Analytics,Beginner
+STU0062,Student 062,student062@example.com,B.Tech AI & DS,1,7.53,Data Analytics,Intermediate
+STU0063,Student 063,student063@example.com,B.Tech AI & DS,3,7.93,Data Analytics,Beginner
+STU0064,Student 064,student064@example.com,B.Tech IT,2,8.79,Software Development,Intermediate
+STU0065,Student 065,student065@example.com,B.Tech IT,4,8.23,Artificial Intelligence,Intermediate
+STU0066,Student 066,student066@example.com,BCA,2,7.88,Data Analytics,Intermediate
+STU0067,Student 067,student067@example.com,MCA,1,7.9,Data Analytics,Advanced
+STU0068,Student 068,student068@example.com,MCA,1,6.81,Data Analytics,Beginner
+STU0069,Student 069,student069@example.com,B.Tech IT,4,5.63,Cybersecurity,Intermediate
+STU0070,Student 070,student070@example.com,B.Tech IT,4,7.38,Data Analytics,Beginner
+STU0071,Student 071,student071@example.com,BCA,1,6.42,Cybersecurity,Intermediate
+STU0072,Student 072,student072@example.com,BCA,3,7.26,Cybersecurity,Advanced
+STU0073,Student 073,student073@example.com,B.Tech AI & DS,4,9.17,Artificial Intelligence,Beginner
+STU0074,Student 074,student074@example.com,B.Sc Computer Science,2,6.51,Data Analytics,Advanced
+STU0075,Student 075,student075@example.com,B.Tech AI & DS,1,5.75,Business Analytics,Intermediate
+STU0076,Student 076,student076@example.com,B.Tech CSE,1,6.71,Software Development,Intermediate
+STU0077,Student 077,student077@example.com,MCA,2,6.76,Data Analytics,Advanced
+STU0078,Student 078,student078@example.com,B.Tech CSE,2,8.35,Data Analytics,Advanced
+STU0079,Student 079,student079@example.com,B.Tech CSE,2,7.9,Cybersecurity,Beginner
+STU0080,Student 080,student080@example.com,MCA,2,8.87,Software Development,Advanced
+STU0081,Student 081,student081@example.com,B.Tech CSE,1,8.36,Cybersecurity,Advanced
+STU0082,Student 082,student082@example.com,MCA,3,7.25,Web Development,Beginner
+STU0083,Student 083,student083@example.com,B.Tech AI & DS,3,9.0,Artificial Intelligence,Intermediate
+STU0084,Student 084,student084@example.com,BCA,2,6.22,Business Analytics,Advanced
+STU0085,Student 085,student085@example.com,B.Sc Computer Science,4,5.6,Web Development,Beginner
+STU0086,Student 086,student086@example.com,B.Tech CSE,4,5.89,Software Development,Advanced
+STU0087,Student 087,student087@example.com,B.Tech CSE,1,8.61,Software Development,Beginner
+STU0088,Student 088,student088@example.com,MCA,3,7.49,Artificial Intelligence,Intermediate
+STU0089,Student 089,student089@example.com,B.Tech CSE,2,6.19,Web Development,Intermediate
+STU0090,Student 090,student090@example.com,B.Tech IT,4,7.65,Software Development,Advanced
+STU0091,Student 091,student091@example.com,B.Sc Computer Science,1,6.15,Business Analytics,Advanced
+STU0092,Student 092,student092@example.com,B.Sc Computer Science,1,8.49,Artificial Intelligence,Intermediate
+STU0093,Student 093,student093@example.com,B.Tech CSE,1,7.42,Business Analytics,Advanced
+STU0094,Student 094,student094@example.com,B.Tech IT,3,7.14,Web Development,Advanced
+STU0095,Student 095,student095@example.com,B.Tech IT,3,6.8,Artificial Intelligence,Advanced
+STU0096,Student 096,student096@example.com,B.Tech AI & DS,3,8.21,Software Development,Intermediate
+STU0097,Student 097,student097@example.com,B.Sc Computer Science,1,7.06,Data Analytics,Advanced
+STU0098,Student 098,student098@example.com,BCA,3,5.88,Data Analytics,Beginner
+STU0099,Student 099,student099@example.com,B.Sc Computer Science,2,6.01,Business Analytics,Intermediate
+STU0100,Student 100,student100@example.com,B.Tech IT,4,9.64,Software Development,Advanced

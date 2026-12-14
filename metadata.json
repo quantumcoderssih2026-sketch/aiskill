@@ -1,0 +1,8 @@
+{
+  "name": "CampusSkill AI",
+  "description": "AI-powered student skill assessment, career recommendation, skill gap analysis, and personalized learning roadmap platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

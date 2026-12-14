@@ -1,0 +1,3616 @@
+{
+  "users": [
+    {
+      "id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "full_name": "Sarthak dhabale",
+      "email": "quantumcoderssih2026@gmail.com",
+      "password_hash": "1d6acaf02666d1e45e8723e8717e9b2b:a3541dd155f9b5904b7db498b859ffb4d9ba52ee6ee013eba085cdf9cabc759e23cfff0597e63b4554e21432743bd1ede7ed30e708e87fb3eff43c22fdf15041",
+      "role": "student",
+      "is_active": true,
+      "created_at": "2026-12-14T16:20:29.985Z",
+      "updated_at": "2026-12-14T16:24:32.468Z"
+    }
+  ],
+  "student_profiles": [
+    {
+      "id": "prof-6a24906f-eafb-41ed-a824-ac1959998e2b",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "phone": "",
+      "college": "TGPCET",
+      "course": "B.TECH DS",
+      "year_of_study": 3,
+      "profile_photo": "/src/assets/images/student_avatar_default_1797263926437.jpg",
+      "career_interests": [],
+      "preferred_industry": "",
+      "short_term_goal": "",
+      "long_term_goal": "",
+      "preferred_domains": [],
+      "profile_completion": 29,
+      "updated_at": "2026-12-14T16:24:32.468Z"
+    }
+  ],
+  "academic_details": [
+    {
+      "id": "acad-d3dc6912-c0d1-488a-a877-c2d03ef2694b",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "cgpa": null,
+      "percentage": null,
+      "previous_performance": "",
+      "certifications": [],
+      "internship_experience": "",
+      "projects": [],
+      "updated_at": "2026-12-14T16:24:32.468Z"
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill-SK01",
+      "code": "SK01",
+      "name": "Python Programming",
+      "skill_type": "Technical",
+      "category": "Programming",
+      "description": "Core syntax, data structures, functions, scripting, and Pythonic problem solving.",
+      "is_active": true
+    },
+    {
+      "id": "skill-SK02",
+      "code": "SK02",
+      "name": "SQL",
+      "skill_type": "Technical",
+      "category": "Database",
+      "description": "Relational database querying, filtering, joins, grouping, and analytical aggregations.",
+      "is_active": true
+    },
+    {
+      "id": "skill-SK03",
+      "code": "SK03",
+      "name": "Excel",
+      "skill_type": "Technical",
+      "category": "Data Tools",
+      "description": "Spreadsheet formulas, PivotTables, data cleaning, and business reporting.",
+      "is_active": true
+    },
+    {
+      "id": "skill-SK04",
+      "code": "SK04",
+      "name": "Power BI",
+      "skill_type": "Technical",
+      "category": "Data Visualization",
+      "description": "Interactive BI dashboards, DAX measures, data modeling, and visual storytelling.",
+      "is_active": true
+    },
+    {
+      "id": "skill-SK05",
+      "code": "SK05",
+      "name": "Statistics",
+      "skill_type": "Technical",
+      "category": "Mathematics",
+      "description": "Descriptive statistics, probability distributions, dispersion, and hypothesis testing.",
+      "is_active": true
+    },
+    {
+      "id": "skill-SK06",
+      "code": "SK06",
+      "name": "Machine Learning",
+      "skill_type": "Technical",
+      "category": "AI/ML",
+      "description": "Supervised and unsupervised learning concepts, evaluation metrics, and generalization.",
+      "is_active": true
+    },
+    {
+      "id": "skill-SK07",
+      "code": "SK07",
+      "name": "HTML",
+      "skill_type": "Technical",
+      "category": "Web Development",
+      "description": "Semantic webpage structure, accessibility attributes, forms, and hypermedia markup.",
+      "is_active": true
+    },
+    {
+      "id": "skill-SK08",
+      "code": "SK08",
+      "name": "CSS",
+      "skill_type": "Technical",
+      "category": "Web Development",
+      "description": "Visual layout systems (Flexbox, Grid), responsive styling, and typography.",
+      "is_active": true
+    },
+    {
+      "id": "skill-SK09",
+      "code": "SK09",
+      "name": "JavaScript",
+      "skill_type": "Technical",
+      "category": "Web Development",
+      "description": "DOM manipulation, modern ES6+ syntax, JSON handling, and asynchronous browser logic.",
+      "is_active": true
+    },
+    {
+      "id": "skill-SK10",
+      "code": "SK10",
+      "name": "React",
+      "skill_type": "Technical",
+      "category": "Web Development",
+      "description": "Component-driven UI architecture, hooks, state management, and JSX rendering.",
+      "is_active": true
+    },
+    {
+      "id": "skill-SK11",
+      "code": "SK11",
+      "name": "Cybersecurity Fundamentals",
+      "skill_type": "Technical",
+      "category": "Security",
+      "description": "Threat awareness, authentication controls, vulnerability hygiene, and risk mitigation.",
+      "is_active": true
+    },
+    {
+      "id": "skill-SK12",
+      "code": "SK12",
+      "name": "Linux",
+      "skill_type": "Technical",
+      "category": "Systems",
+      "description": "Command-line navigation, file permissions, shell workflows, and system administration basics.",
+      "is_active": true
+    },
+    {
+      "id": "skill-SK13",
+      "code": "SK13",
+      "name": "Communication",
+      "skill_type": "Soft",
+      "category": "Communication",
+      "description": "Active listening, clear technical and business writing, and structured presentation.",
+      "is_active": true
+    },
+    {
+      "id": "skill-SK14",
+      "code": "SK14",
+      "name": "Problem Solving",
+      "skill_type": "Soft",
+      "category": "Thinking",
+      "description": "Problem framing, decomposition, hypothesis testing, and solution evaluation.",
+      "is_active": true
+    },
+    {
+      "id": "skill-SK15",
+      "code": "SK15",
+      "name": "Teamwork",
+      "skill_type": "Soft",
+      "category": "Collaboration",
+      "description": "Cross-functional collaboration, constructive conflict resolution, and shared ownership.",
+      "is_active": true
+    },
+    {
+      "id": "skill-SK16",
+      "code": "SK16",
+      "name": "Critical Thinking",
+      "skill_type": "Soft",
+      "category": "Thinking",
+      "description": "Evidence evaluation, bias detection, multi-source verification, and logical reasoning.",
+      "is_active": true
+    },
+    {
+      "id": "skill-SK17",
+      "code": "SK17",
+      "name": "Adaptability",
+      "skill_type": "Soft",
+      "category": "Personal",
+      "description": "Learning agility, feedback incorporation, and resilience to shifting project requirements.",
+      "is_active": true
+    },
+    {
+      "id": "skill-SK18",
+      "code": "SK18",
+      "name": "Time Management",
+      "skill_type": "Soft",
+      "category": "Personal",
+      "description": "Task prioritization, realistic scheduling, buffer planning, and deadline execution.",
+      "is_active": true
+    }
+  ],
+  "student_skills": [
+    {
+      "id": "ss-9ef186b2-5021-4b6a-94ea-69f00aba6769",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "skill_id": "skill-SK01",
+      "self_rating": 4,
+      "assessed_level": 4,
+      "latest_score_pct": 66.7,
+      "updated_at": "2026-12-14T16:24:32.649Z"
+    },
+    {
+      "id": "ss-16ec2db5-fc7d-45d5-a6b4-7b4e90aff27d",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "skill_id": "skill-SK02",
+      "self_rating": 0,
+      "assessed_level": 0,
+      "latest_score_pct": null,
+      "updated_at": "2026-12-14T16:24:32.649Z"
+    },
+    {
+      "id": "ss-e029ae93-7cc6-4ed3-941e-e51b5a901c13",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "skill_id": "skill-SK03",
+      "self_rating": 0,
+      "assessed_level": 0,
+      "latest_score_pct": null,
+      "updated_at": "2026-12-14T16:24:32.649Z"
+    },
+    {
+      "id": "ss-546d4f99-4e6f-4e72-b062-7924c1412340",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "skill_id": "skill-SK04",
+      "self_rating": 0,
+      "assessed_level": 0,
+      "latest_score_pct": null,
+      "updated_at": "2026-12-14T16:24:32.649Z"
+    },
+    {
+      "id": "ss-83f3c5d9-58f9-4d16-8cf7-811beb0b00f5",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "skill_id": "skill-SK05",
+      "self_rating": 0,
+      "assessed_level": 0,
+      "latest_score_pct": null,
+      "updated_at": "2026-12-14T16:24:32.649Z"
+    },
+    {
+      "id": "ss-310971ef-2a83-48cf-8d5d-f36f910344af",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "skill_id": "skill-SK06",
+      "self_rating": 0,
+      "assessed_level": 0,
+      "latest_score_pct": null,
+      "updated_at": "2026-12-14T16:24:32.649Z"
+    },
+    {
+      "id": "ss-8a4467e0-3805-4607-971a-76695761daa0",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "skill_id": "skill-SK07",
+      "self_rating": 0,
+      "assessed_level": 0,
+      "latest_score_pct": null,
+      "updated_at": "2026-12-14T16:24:32.649Z"
+    },
+    {
+      "id": "ss-b101ad38-4a03-45d4-baf0-2c02251e6b2f",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "skill_id": "skill-SK08",
+      "self_rating": 0,
+      "assessed_level": 0,
+      "latest_score_pct": null,
+      "updated_at": "2026-12-14T16:24:32.649Z"
+    },
+    {
+      "id": "ss-1825f472-4251-4711-9ec6-4794906a3500",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "skill_id": "skill-SK09",
+      "self_rating": 0,
+      "assessed_level": 0,
+      "latest_score_pct": null,
+      "updated_at": "2026-12-14T16:24:32.649Z"
+    },
+    {
+      "id": "ss-50d20bf4-1185-4a6c-a284-788947d00363",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "skill_id": "skill-SK10",
+      "self_rating": 0,
+      "assessed_level": 0,
+      "latest_score_pct": null,
+      "updated_at": "2026-12-14T16:24:32.649Z"
+    },
+    {
+      "id": "ss-c5b527aa-7670-400f-a472-9d1ea30bbd66",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "skill_id": "skill-SK11",
+      "self_rating": 0,
+      "assessed_level": 0,
+      "latest_score_pct": null,
+      "updated_at": "2026-12-14T16:24:32.649Z"
+    },
+    {
+      "id": "ss-69e43185-1b00-4b34-be8d-59a3b278fb47",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "skill_id": "skill-SK12",
+      "self_rating": 0,
+      "assessed_level": 0,
+      "latest_score_pct": null,
+      "updated_at": "2026-12-14T16:24:32.649Z"
+    },
+    {
+      "id": "ss-dec483b2-8cff-43c1-95f3-ffd66a54f698",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "skill_id": "skill-SK13",
+      "self_rating": 0,
+      "assessed_level": 0,
+      "latest_score_pct": null,
+      "updated_at": "2026-12-14T16:24:32.649Z"
+    },
+    {
+      "id": "ss-79aa14e6-ed11-42e3-9fab-7e28484a8b43",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "skill_id": "skill-SK14",
+      "self_rating": 0,
+      "assessed_level": 0,
+      "latest_score_pct": null,
+      "updated_at": "2026-12-14T16:24:32.649Z"
+    },
+    {
+      "id": "ss-67b462f8-9c78-4120-8c99-ee81c271f87d",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "skill_id": "skill-SK15",
+      "self_rating": 0,
+      "assessed_level": 0,
+      "latest_score_pct": null,
+      "updated_at": "2026-12-14T16:24:32.649Z"
+    },
+    {
+      "id": "ss-ab62df08-d57f-4e15-aaaf-1dcf95278917",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "skill_id": "skill-SK16",
+      "self_rating": 0,
+      "assessed_level": 0,
+      "latest_score_pct": null,
+      "updated_at": "2026-12-14T16:24:32.649Z"
+    },
+    {
+      "id": "ss-7b4c264e-e07f-4ebd-9db0-3d02aea5f9c8",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "skill_id": "skill-SK17",
+      "self_rating": 0,
+      "assessed_level": 0,
+      "latest_score_pct": null,
+      "updated_at": "2026-12-14T16:24:32.649Z"
+    },
+    {
+      "id": "ss-8faf3172-07e4-4978-9b41-6931968b290a",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "skill_id": "skill-SK18",
+      "self_rating": 0,
+      "assessed_level": 0,
+      "latest_score_pct": null,
+      "updated_at": "2026-12-14T16:24:32.649Z"
+    }
+  ],
+  "assessment_categories": [
+    {
+      "id": "cat-SK01",
+      "skill_id": "skill-SK01",
+      "title": "Python Programming Skill Assessment",
+      "instructions": "Evaluate your foundational and applied proficiency in Python Programming. Answer all multiple-choice questions carefully before submitting. Your score maps directly to your verified 1–5 skill profile.",
+      "duration_minutes": 8,
+      "difficulty": "Easy",
+      "passing_threshold": 60,
+      "is_active": true
+    },
+    {
+      "id": "cat-SK02",
+      "skill_id": "skill-SK02",
+      "title": "SQL Skill Assessment",
+      "instructions": "Evaluate your foundational and applied proficiency in SQL. Answer all multiple-choice questions carefully before submitting. Your score maps directly to your verified 1–5 skill profile.",
+      "duration_minutes": 8,
+      "difficulty": "Easy",
+      "passing_threshold": 60,
+      "is_active": true
+    },
+    {
+      "id": "cat-SK03",
+      "skill_id": "skill-SK03",
+      "title": "Excel Skill Assessment",
+      "instructions": "Evaluate your foundational and applied proficiency in Excel. Answer all multiple-choice questions carefully before submitting. Your score maps directly to your verified 1–5 skill profile.",
+      "duration_minutes": 8,
+      "difficulty": "Easy",
+      "passing_threshold": 60,
+      "is_active": true
+    },
+    {
+      "id": "cat-SK04",
+      "skill_id": "skill-SK04",
+      "title": "Power BI Skill Assessment",
+      "instructions": "Evaluate your foundational and applied proficiency in Power BI. Answer all multiple-choice questions carefully before submitting. Your score maps directly to your verified 1–5 skill profile.",
+      "duration_minutes": 8,
+      "difficulty": "Easy",
+      "passing_threshold": 60,
+      "is_active": true
+    },
+    {
+      "id": "cat-SK05",
+      "skill_id": "skill-SK05",
+      "title": "Statistics Skill Assessment",
+      "instructions": "Evaluate your foundational and applied proficiency in Statistics. Answer all multiple-choice questions carefully before submitting. Your score maps directly to your verified 1–5 skill profile.",
+      "duration_minutes": 8,
+      "difficulty": "Easy",
+      "passing_threshold": 60,
+      "is_active": true
+    },
+    {
+      "id": "cat-SK06",
+      "skill_id": "skill-SK06",
+      "title": "Machine Learning Skill Assessment",
+      "instructions": "Evaluate your foundational and applied proficiency in Machine Learning. Answer all multiple-choice questions carefully before submitting. Your score maps directly to your verified 1–5 skill profile.",
+      "duration_minutes": 8,
+      "difficulty": "Easy",
+      "passing_threshold": 60,
+      "is_active": true
+    },
+    {
+      "id": "cat-SK07",
+      "skill_id": "skill-SK07",
+      "title": "HTML Skill Assessment",
+      "instructions": "Evaluate your foundational and applied proficiency in HTML. Answer all multiple-choice questions carefully before submitting. Your score maps directly to your verified 1–5 skill profile.",
+      "duration_minutes": 8,
+      "difficulty": "Easy",
+      "passing_threshold": 60,
+      "is_active": true
+    },
+    {
+      "id": "cat-SK08",
+      "skill_id": "skill-SK08",
+      "title": "CSS Skill Assessment",
+      "instructions": "Evaluate your foundational and applied proficiency in CSS. Answer all multiple-choice questions carefully before submitting. Your score maps directly to your verified 1–5 skill profile.",
+      "duration_minutes": 8,
+      "difficulty": "Easy",
+      "passing_threshold": 60,
+      "is_active": true
+    },
+    {
+      "id": "cat-SK09",
+      "skill_id": "skill-SK09",
+      "title": "JavaScript Skill Assessment",
+      "instructions": "Evaluate your foundational and applied proficiency in JavaScript. Answer all multiple-choice questions carefully before submitting. Your score maps directly to your verified 1–5 skill profile.",
+      "duration_minutes": 8,
+      "difficulty": "Easy",
+      "passing_threshold": 60,
+      "is_active": true
+    },
+    {
+      "id": "cat-SK10",
+      "skill_id": "skill-SK10",
+      "title": "React Skill Assessment",
+      "instructions": "Evaluate your foundational and applied proficiency in React. Answer all multiple-choice questions carefully before submitting. Your score maps directly to your verified 1–5 skill profile.",
+      "duration_minutes": 8,
+      "difficulty": "Easy",
+      "passing_threshold": 60,
+      "is_active": true
+    },
+    {
+      "id": "cat-SK11",
+      "skill_id": "skill-SK11",
+      "title": "Cybersecurity Fundamentals Skill Assessment",
+      "instructions": "Evaluate your foundational and applied proficiency in Cybersecurity Fundamentals. Answer all multiple-choice questions carefully before submitting. Your score maps directly to your verified 1–5 skill profile.",
+      "duration_minutes": 8,
+      "difficulty": "Easy",
+      "passing_threshold": 60,
+      "is_active": true
+    },
+    {
+      "id": "cat-SK12",
+      "skill_id": "skill-SK12",
+      "title": "Linux Skill Assessment",
+      "instructions": "Evaluate your foundational and applied proficiency in Linux. Answer all multiple-choice questions carefully before submitting. Your score maps directly to your verified 1–5 skill profile.",
+      "duration_minutes": 8,
+      "difficulty": "Easy",
+      "passing_threshold": 60,
+      "is_active": true
+    },
+    {
+      "id": "cat-SK13",
+      "skill_id": "skill-SK13",
+      "title": "Communication Skill Assessment",
+      "instructions": "Evaluate your foundational and applied proficiency in Communication. Answer all multiple-choice questions carefully before submitting. Your score maps directly to your verified 1–5 skill profile.",
+      "duration_minutes": 8,
+      "difficulty": "Easy",
+      "passing_threshold": 60,
+      "is_active": true
+    },
+    {
+      "id": "cat-SK14",
+      "skill_id": "skill-SK14",
+      "title": "Problem Solving Skill Assessment",
+      "instructions": "Evaluate your foundational and applied proficiency in Problem Solving. Answer all multiple-choice questions carefully before submitting. Your score maps directly to your verified 1–5 skill profile.",
+      "duration_minutes": 8,
+      "difficulty": "Easy",
+      "passing_threshold": 60,
+      "is_active": true
+    },
+    {
+      "id": "cat-SK15",
+      "skill_id": "skill-SK15",
+      "title": "Teamwork Skill Assessment",
+      "instructions": "Evaluate your foundational and applied proficiency in Teamwork. Answer all multiple-choice questions carefully before submitting. Your score maps directly to your verified 1–5 skill profile.",
+      "duration_minutes": 8,
+      "difficulty": "Easy",
+      "passing_threshold": 60,
+      "is_active": true
+    },
+    {
+      "id": "cat-SK16",
+      "skill_id": "skill-SK16",
+      "title": "Critical Thinking Skill Assessment",
+      "instructions": "Evaluate your foundational and applied proficiency in Critical Thinking. Answer all multiple-choice questions carefully before submitting. Your score maps directly to your verified 1–5 skill profile.",
+      "duration_minutes": 8,
+      "difficulty": "Easy",
+      "passing_threshold": 60,
+      "is_active": true
+    },
+    {
+      "id": "cat-SK17",
+      "skill_id": "skill-SK17",
+      "title": "Adaptability Skill Assessment",
+      "instructions": "Evaluate your foundational and applied proficiency in Adaptability. Answer all multiple-choice questions carefully before submitting. Your score maps directly to your verified 1–5 skill profile.",
+      "duration_minutes": 8,
+      "difficulty": "Easy",
+      "passing_threshold": 60,
+      "is_active": true
+    },
+    {
+      "id": "cat-SK18",
+      "skill_id": "skill-SK18",
+      "title": "Time Management Skill Assessment",
+      "instructions": "Evaluate your foundational and applied proficiency in Time Management. Answer all multiple-choice questions carefully before submitting. Your score maps directly to your verified 1–5 skill profile.",
+      "duration_minutes": 8,
+      "difficulty": "Easy",
+      "passing_threshold": 60,
+      "is_active": true
+    }
+  ],
+  "assessment_questions": [
+    {
+      "id": "q-Q001",
+      "category_id": "cat-SK01",
+      "skill_id": "skill-SK01",
+      "question_text": "Which keyword defines a function in Python?",
+      "difficulty": "Easy",
+      "explanation": "def starts a function definition.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q002",
+      "category_id": "cat-SK01",
+      "skill_id": "skill-SK01",
+      "question_text": "Which data type stores key-value pairs?",
+      "difficulty": "Easy",
+      "explanation": "A dictionary stores key-value pairs.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q003",
+      "category_id": "cat-SK01",
+      "skill_id": "skill-SK01",
+      "question_text": "What does len([2,4,6]) return?",
+      "difficulty": "Easy",
+      "explanation": "The list contains three elements.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q004",
+      "category_id": "cat-SK02",
+      "skill_id": "skill-SK02",
+      "question_text": "Which SQL command retrieves rows?",
+      "difficulty": "Easy",
+      "explanation": "SELECT retrieves data.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q005",
+      "category_id": "cat-SK02",
+      "skill_id": "skill-SK02",
+      "question_text": "Which clause filters rows?",
+      "difficulty": "Easy",
+      "explanation": "WHERE filters rows.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q006",
+      "category_id": "cat-SK02",
+      "skill_id": "skill-SK02",
+      "question_text": "Which function counts rows?",
+      "difficulty": "Easy",
+      "explanation": "COUNT() returns a count.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q007",
+      "category_id": "cat-SK03",
+      "skill_id": "skill-SK03",
+      "question_text": "Which function adds values?",
+      "difficulty": "Easy",
+      "explanation": "SUM adds numbers.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q008",
+      "category_id": "cat-SK03",
+      "skill_id": "skill-SK03",
+      "question_text": "Which symbol starts an Excel formula?",
+      "difficulty": "Easy",
+      "explanation": "Excel formulas start with equals.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q009",
+      "category_id": "cat-SK03",
+      "skill_id": "skill-SK03",
+      "question_text": "Which feature summarizes data interactively?",
+      "difficulty": "Easy",
+      "explanation": "PivotTables summarize data.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q010",
+      "category_id": "cat-SK04",
+      "skill_id": "skill-SK04",
+      "question_text": "What is Power BI mainly used for?",
+      "difficulty": "Easy",
+      "explanation": "Power BI supports analytics and dashboards.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q011",
+      "category_id": "cat-SK04",
+      "skill_id": "skill-SK04",
+      "question_text": "Which view is used to create report visuals?",
+      "difficulty": "Easy",
+      "explanation": "Report view is used to build visuals.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q012",
+      "category_id": "cat-SK04",
+      "skill_id": "skill-SK04",
+      "question_text": "What language is used for Power BI measures?",
+      "difficulty": "Easy",
+      "explanation": "DAX defines measures and calculations.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q013",
+      "category_id": "cat-SK05",
+      "skill_id": "skill-SK05",
+      "question_text": "What is the mean?",
+      "difficulty": "Easy",
+      "explanation": "Mean is arithmetic average.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q014",
+      "category_id": "cat-SK05",
+      "skill_id": "skill-SK05",
+      "question_text": "Which measure is the middle value?",
+      "difficulty": "Easy",
+      "explanation": "Median is the middle ordered value.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q015",
+      "category_id": "cat-SK05",
+      "skill_id": "skill-SK05",
+      "question_text": "What does standard deviation describe?",
+      "difficulty": "Easy",
+      "explanation": "Standard deviation measures dispersion.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q016",
+      "category_id": "cat-SK06",
+      "skill_id": "skill-SK06",
+      "question_text": "What is supervised learning?",
+      "difficulty": "Easy",
+      "explanation": "Supervised models learn from labelled examples.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q017",
+      "category_id": "cat-SK06",
+      "skill_id": "skill-SK06",
+      "question_text": "Which task predicts a category?",
+      "difficulty": "Easy",
+      "explanation": "Classification predicts classes.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q018",
+      "category_id": "cat-SK06",
+      "skill_id": "skill-SK06",
+      "question_text": "What is overfitting?",
+      "difficulty": "Easy",
+      "explanation": "Overfitting harms generalization.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q019",
+      "category_id": "cat-SK07",
+      "skill_id": "skill-SK07",
+      "question_text": "What does HTML define?",
+      "difficulty": "Easy",
+      "explanation": "HTML structures webpage content.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q020",
+      "category_id": "cat-SK07",
+      "skill_id": "skill-SK07",
+      "question_text": "Which tag creates a hyperlink?",
+      "difficulty": "Easy",
+      "explanation": "The anchor tag creates links.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q021",
+      "category_id": "cat-SK07",
+      "skill_id": "skill-SK07",
+      "question_text": "Which attribute provides image text alternative?",
+      "difficulty": "Easy",
+      "explanation": "alt provides alternative text.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q022",
+      "category_id": "cat-SK08",
+      "skill_id": "skill-SK08",
+      "question_text": "What does CSS control?",
+      "difficulty": "Easy",
+      "explanation": "CSS styles web pages.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q023",
+      "category_id": "cat-SK08",
+      "skill_id": "skill-SK08",
+      "question_text": "Which property changes text color?",
+      "difficulty": "Easy",
+      "explanation": "color sets text color.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q024",
+      "category_id": "cat-SK08",
+      "skill_id": "skill-SK08",
+      "question_text": "Which layout system is one-dimensional?",
+      "difficulty": "Easy",
+      "explanation": "Flexbox lays out items along one axis.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q025",
+      "category_id": "cat-SK09",
+      "skill_id": "skill-SK09",
+      "question_text": "Which keyword declares a block-scoped variable?",
+      "difficulty": "Easy",
+      "explanation": "let is block-scoped.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q026",
+      "category_id": "cat-SK09",
+      "skill_id": "skill-SK09",
+      "question_text": "Which method selects an element by ID?",
+      "difficulty": "Easy",
+      "explanation": "getElementById selects by ID.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q027",
+      "category_id": "cat-SK09",
+      "skill_id": "skill-SK09",
+      "question_text": "What does JSON.parse do?",
+      "difficulty": "Easy",
+      "explanation": "JSON.parse parses JSON text.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q028",
+      "category_id": "cat-SK10",
+      "skill_id": "skill-SK10",
+      "question_text": "What is a React component?",
+      "difficulty": "Easy",
+      "explanation": "Components build reusable UI.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q029",
+      "category_id": "cat-SK10",
+      "skill_id": "skill-SK10",
+      "question_text": "Which hook manages local component state?",
+      "difficulty": "Easy",
+      "explanation": "useState manages state.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q030",
+      "category_id": "cat-SK10",
+      "skill_id": "skill-SK10",
+      "question_text": "What is JSX?",
+      "difficulty": "Easy",
+      "explanation": "JSX describes UI in JavaScript.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q031",
+      "category_id": "cat-SK11",
+      "skill_id": "skill-SK11",
+      "question_text": "What is phishing?",
+      "difficulty": "Easy",
+      "explanation": "Phishing tricks users into revealing information.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q032",
+      "category_id": "cat-SK11",
+      "skill_id": "skill-SK11",
+      "question_text": "What does MFA add?",
+      "difficulty": "Easy",
+      "explanation": "MFA uses multiple factors.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q033",
+      "category_id": "cat-SK11",
+      "skill_id": "skill-SK11",
+      "question_text": "Why apply software updates?",
+      "difficulty": "Easy",
+      "explanation": "Updates often fix security flaws.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q034",
+      "category_id": "cat-SK12",
+      "skill_id": "skill-SK12",
+      "question_text": "Which command lists files?",
+      "difficulty": "Easy",
+      "explanation": "ls lists directory contents.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q035",
+      "category_id": "cat-SK12",
+      "skill_id": "skill-SK12",
+      "question_text": "Which command shows current directory?",
+      "difficulty": "Easy",
+      "explanation": "pwd prints working directory.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q036",
+      "category_id": "cat-SK12",
+      "skill_id": "skill-SK12",
+      "question_text": "Which command changes directory?",
+      "difficulty": "Easy",
+      "explanation": "cd changes directory.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q037",
+      "category_id": "cat-SK13",
+      "skill_id": "skill-SK13",
+      "question_text": "What is active listening?",
+      "difficulty": "Easy",
+      "explanation": "Active listening checks understanding.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q038",
+      "category_id": "cat-SK13",
+      "skill_id": "skill-SK13",
+      "question_text": "Which is best in a professional email?",
+      "difficulty": "Easy",
+      "explanation": "Clear writing improves communication.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q039",
+      "category_id": "cat-SK13",
+      "skill_id": "skill-SK13",
+      "question_text": "What helps explain a complex idea?",
+      "difficulty": "Easy",
+      "explanation": "Examples make ideas easier to understand.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q040",
+      "category_id": "cat-SK14",
+      "skill_id": "skill-SK14",
+      "question_text": "What is a useful first step?",
+      "difficulty": "Easy",
+      "explanation": "Define the problem before solving.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q041",
+      "category_id": "cat-SK14",
+      "skill_id": "skill-SK14",
+      "question_text": "Why break a large task into smaller parts?",
+      "difficulty": "Easy",
+      "explanation": "Smaller steps are easier to handle.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q042",
+      "category_id": "cat-SK14",
+      "skill_id": "skill-SK14",
+      "question_text": "What should you do after testing a solution?",
+      "difficulty": "Easy",
+      "explanation": "Review helps improve solutions.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q043",
+      "category_id": "cat-SK15",
+      "skill_id": "skill-SK15",
+      "question_text": "What supports effective teamwork?",
+      "difficulty": "Easy",
+      "explanation": "Communication and clear roles help teams.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q044",
+      "category_id": "cat-SK15",
+      "skill_id": "skill-SK15",
+      "question_text": "How should disagreement be handled?",
+      "difficulty": "Easy",
+      "explanation": "Respectful discussion helps resolve conflict.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q045",
+      "category_id": "cat-SK15",
+      "skill_id": "skill-SK15",
+      "question_text": "What is collaboration?",
+      "difficulty": "Easy",
+      "explanation": "Collaboration means working together.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q046",
+      "category_id": "cat-SK16",
+      "skill_id": "skill-SK16",
+      "question_text": "Which action checks a claim?",
+      "difficulty": "Easy",
+      "explanation": "Evidence evaluation supports critical thinking.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q047",
+      "category_id": "cat-SK16",
+      "skill_id": "skill-SK16",
+      "question_text": "What is a bias?",
+      "difficulty": "Easy",
+      "explanation": "Bias can affect judgement.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q048",
+      "category_id": "cat-SK16",
+      "skill_id": "skill-SK16",
+      "question_text": "Why compare multiple sources?",
+      "difficulty": "Easy",
+      "explanation": "Multiple sources help cross-check claims.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q049",
+      "category_id": "cat-SK17",
+      "skill_id": "skill-SK17",
+      "question_text": "What demonstrates adaptability?",
+      "difficulty": "Easy",
+      "explanation": "Adaptability means adjusting to change.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q050",
+      "category_id": "cat-SK17",
+      "skill_id": "skill-SK17",
+      "question_text": "What is a constructive response to feedback?",
+      "difficulty": "Easy",
+      "explanation": "Feedback can guide improvement.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q051",
+      "category_id": "cat-SK17",
+      "skill_id": "skill-SK17",
+      "question_text": "Why learn new tools?",
+      "difficulty": "Easy",
+      "explanation": "New tools help meet changing requirements.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q052",
+      "category_id": "cat-SK18",
+      "skill_id": "skill-SK18",
+      "question_text": "Which method prioritizes tasks?",
+      "difficulty": "Easy",
+      "explanation": "Prioritization helps allocate time.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q053",
+      "category_id": "cat-SK18",
+      "skill_id": "skill-SK18",
+      "question_text": "What is a realistic task plan?",
+      "difficulty": "Easy",
+      "explanation": "Small timed steps support planning.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    },
+    {
+      "id": "q-Q054",
+      "category_id": "cat-SK18",
+      "skill_id": "skill-SK18",
+      "question_text": "Why include buffer time?",
+      "difficulty": "Easy",
+      "explanation": "Buffers help manage uncertainty.",
+      "created_at": "2026-12-14T16:07:50.992Z"
+    }
+  ],
+  "question_options": [
+    {
+      "id": "q-Q001-A",
+      "question_id": "q-Q001",
+      "option_key": "A",
+      "option_text": "func",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q001-B",
+      "question_id": "q-Q001",
+      "option_key": "B",
+      "option_text": "def",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q001-C",
+      "question_id": "q-Q001",
+      "option_key": "C",
+      "option_text": "function",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q001-D",
+      "question_id": "q-Q001",
+      "option_key": "D",
+      "option_text": "define",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q002-A",
+      "question_id": "q-Q002",
+      "option_key": "A",
+      "option_text": "List",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q002-B",
+      "question_id": "q-Q002",
+      "option_key": "B",
+      "option_text": "Tuple",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q002-C",
+      "question_id": "q-Q002",
+      "option_key": "C",
+      "option_text": "Dictionary",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q002-D",
+      "question_id": "q-Q002",
+      "option_key": "D",
+      "option_text": "Set",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q003-A",
+      "question_id": "q-Q003",
+      "option_key": "A",
+      "option_text": "2",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q003-B",
+      "question_id": "q-Q003",
+      "option_key": "B",
+      "option_text": "3",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q003-C",
+      "question_id": "q-Q003",
+      "option_key": "C",
+      "option_text": "6",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q003-D",
+      "question_id": "q-Q003",
+      "option_key": "D",
+      "option_text": "Error",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q004-A",
+      "question_id": "q-Q004",
+      "option_key": "A",
+      "option_text": "GET",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q004-B",
+      "question_id": "q-Q004",
+      "option_key": "B",
+      "option_text": "SELECT",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q004-C",
+      "question_id": "q-Q004",
+      "option_key": "C",
+      "option_text": "OPEN",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q004-D",
+      "question_id": "q-Q004",
+      "option_key": "D",
+      "option_text": "FETCH ALL",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q005-A",
+      "question_id": "q-Q005",
+      "option_key": "A",
+      "option_text": "ORDER BY",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q005-B",
+      "question_id": "q-Q005",
+      "option_key": "B",
+      "option_text": "GROUP BY",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q005-C",
+      "question_id": "q-Q005",
+      "option_key": "C",
+      "option_text": "WHERE",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q005-D",
+      "question_id": "q-Q005",
+      "option_key": "D",
+      "option_text": "JOIN",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q006-A",
+      "question_id": "q-Q006",
+      "option_key": "A",
+      "option_text": "SUM()",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q006-B",
+      "question_id": "q-Q006",
+      "option_key": "B",
+      "option_text": "COUNT()",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q006-C",
+      "question_id": "q-Q006",
+      "option_key": "C",
+      "option_text": "TOTAL()",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q006-D",
+      "question_id": "q-Q006",
+      "option_key": "D",
+      "option_text": "NUMBER()",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q007-A",
+      "question_id": "q-Q007",
+      "option_key": "A",
+      "option_text": "COUNT",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q007-B",
+      "question_id": "q-Q007",
+      "option_key": "B",
+      "option_text": "SUM",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q007-C",
+      "question_id": "q-Q007",
+      "option_key": "C",
+      "option_text": "MAX",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q007-D",
+      "question_id": "q-Q007",
+      "option_key": "D",
+      "option_text": "IF",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q008-A",
+      "question_id": "q-Q008",
+      "option_key": "A",
+      "option_text": "#",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q008-B",
+      "question_id": "q-Q008",
+      "option_key": "B",
+      "option_text": "@",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q008-C",
+      "question_id": "q-Q008",
+      "option_key": "C",
+      "option_text": "=",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q008-D",
+      "question_id": "q-Q008",
+      "option_key": "D",
+      "option_text": "&",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q009-A",
+      "question_id": "q-Q009",
+      "option_key": "A",
+      "option_text": "WordArt",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q009-B",
+      "question_id": "q-Q009",
+      "option_key": "B",
+      "option_text": "PivotTable",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q009-C",
+      "question_id": "q-Q009",
+      "option_key": "C",
+      "option_text": "Spell Check",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q009-D",
+      "question_id": "q-Q009",
+      "option_key": "D",
+      "option_text": "Freeze Pane",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q010-A",
+      "question_id": "q-Q010",
+      "option_key": "A",
+      "option_text": "Video editing",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q010-B",
+      "question_id": "q-Q010",
+      "option_key": "B",
+      "option_text": "Business intelligence",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q010-C",
+      "question_id": "q-Q010",
+      "option_key": "C",
+      "option_text": "Operating systems",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q010-D",
+      "question_id": "q-Q010",
+      "option_key": "D",
+      "option_text": "Email",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q011-A",
+      "question_id": "q-Q011",
+      "option_key": "A",
+      "option_text": "Report view",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q011-B",
+      "question_id": "q-Q011",
+      "option_key": "B",
+      "option_text": "Model view only",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q011-C",
+      "question_id": "q-Q011",
+      "option_key": "C",
+      "option_text": "Query view",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q011-D",
+      "question_id": "q-Q011",
+      "option_key": "D",
+      "option_text": "Code view",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q012-A",
+      "question_id": "q-Q012",
+      "option_key": "A",
+      "option_text": "DAX",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q012-B",
+      "question_id": "q-Q012",
+      "option_key": "B",
+      "option_text": "HTML",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q012-C",
+      "question_id": "q-Q012",
+      "option_key": "C",
+      "option_text": "C",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q012-D",
+      "question_id": "q-Q012",
+      "option_key": "D",
+      "option_text": "Bash",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q013-A",
+      "question_id": "q-Q013",
+      "option_key": "A",
+      "option_text": "Middle value",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q013-B",
+      "question_id": "q-Q013",
+      "option_key": "B",
+      "option_text": "Most frequent value",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q013-C",
+      "question_id": "q-Q013",
+      "option_key": "C",
+      "option_text": "Sum divided by count",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q013-D",
+      "question_id": "q-Q013",
+      "option_key": "D",
+      "option_text": "Largest value",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q014-A",
+      "question_id": "q-Q014",
+      "option_key": "A",
+      "option_text": "Mean",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q014-B",
+      "question_id": "q-Q014",
+      "option_key": "B",
+      "option_text": "Median",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q014-C",
+      "question_id": "q-Q014",
+      "option_key": "C",
+      "option_text": "Range",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q014-D",
+      "question_id": "q-Q014",
+      "option_key": "D",
+      "option_text": "Variance",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q015-A",
+      "question_id": "q-Q015",
+      "option_key": "A",
+      "option_text": "Spread",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q015-B",
+      "question_id": "q-Q015",
+      "option_key": "B",
+      "option_text": "Category",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q015-C",
+      "question_id": "q-Q015",
+      "option_key": "C",
+      "option_text": "Total",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q015-D",
+      "question_id": "q-Q015",
+      "option_key": "D",
+      "option_text": "Correlation only",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q016-A",
+      "question_id": "q-Q016",
+      "option_key": "A",
+      "option_text": "Learning with labelled examples",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q016-B",
+      "question_id": "q-Q016",
+      "option_key": "B",
+      "option_text": "No data",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q016-C",
+      "question_id": "q-Q016",
+      "option_key": "C",
+      "option_text": "Manual coding only",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q016-D",
+      "question_id": "q-Q016",
+      "option_key": "D",
+      "option_text": "Data encryption",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q017-A",
+      "question_id": "q-Q017",
+      "option_key": "A",
+      "option_text": "Regression",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q017-B",
+      "question_id": "q-Q017",
+      "option_key": "B",
+      "option_text": "Classification",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q017-C",
+      "question_id": "q-Q017",
+      "option_key": "C",
+      "option_text": "Clustering",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q017-D",
+      "question_id": "q-Q017",
+      "option_key": "D",
+      "option_text": "Sorting",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q018-A",
+      "question_id": "q-Q018",
+      "option_key": "A",
+      "option_text": "Model performs well on new data",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q018-B",
+      "question_id": "q-Q018",
+      "option_key": "B",
+      "option_text": "Model memorizes training patterns",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q018-C",
+      "question_id": "q-Q018",
+      "option_key": "C",
+      "option_text": "Missing values",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q018-D",
+      "question_id": "q-Q018",
+      "option_key": "D",
+      "option_text": "Slow internet",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q019-A",
+      "question_id": "q-Q019",
+      "option_key": "A",
+      "option_text": "Webpage structure",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q019-B",
+      "question_id": "q-Q019",
+      "option_key": "B",
+      "option_text": "Database queries",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q019-C",
+      "question_id": "q-Q019",
+      "option_key": "C",
+      "option_text": "Network routing",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q019-D",
+      "question_id": "q-Q019",
+      "option_key": "D",
+      "option_text": "Image compression",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q020-A",
+      "question_id": "q-Q020",
+      "option_key": "A",
+      "option_text": "<p>",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q020-B",
+      "question_id": "q-Q020",
+      "option_key": "B",
+      "option_text": "<a>",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q020-C",
+      "question_id": "q-Q020",
+      "option_key": "C",
+      "option_text": "<h1>",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q020-D",
+      "question_id": "q-Q020",
+      "option_key": "D",
+      "option_text": "<img>",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q021-A",
+      "question_id": "q-Q021",
+      "option_key": "A",
+      "option_text": "src",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q021-B",
+      "question_id": "q-Q021",
+      "option_key": "B",
+      "option_text": "href",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q021-C",
+      "question_id": "q-Q021",
+      "option_key": "C",
+      "option_text": "alt",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q021-D",
+      "question_id": "q-Q021",
+      "option_key": "D",
+      "option_text": "class",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q022-A",
+      "question_id": "q-Q022",
+      "option_key": "A",
+      "option_text": "Page styling",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q022-B",
+      "question_id": "q-Q022",
+      "option_key": "B",
+      "option_text": "Database storage",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q022-C",
+      "question_id": "q-Q022",
+      "option_key": "C",
+      "option_text": "Server routing",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q022-D",
+      "question_id": "q-Q022",
+      "option_key": "D",
+      "option_text": "Authentication",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q023-A",
+      "question_id": "q-Q023",
+      "option_key": "A",
+      "option_text": "font-size",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q023-B",
+      "question_id": "q-Q023",
+      "option_key": "B",
+      "option_text": "color",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q023-C",
+      "question_id": "q-Q023",
+      "option_key": "C",
+      "option_text": "padding",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q023-D",
+      "question_id": "q-Q023",
+      "option_key": "D",
+      "option_text": "display",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q024-A",
+      "question_id": "q-Q024",
+      "option_key": "A",
+      "option_text": "Grid",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q024-B",
+      "question_id": "q-Q024",
+      "option_key": "B",
+      "option_text": "Flexbox",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q024-C",
+      "question_id": "q-Q024",
+      "option_key": "C",
+      "option_text": "Table",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q024-D",
+      "question_id": "q-Q024",
+      "option_key": "D",
+      "option_text": "Float only",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q025-A",
+      "question_id": "q-Q025",
+      "option_key": "A",
+      "option_text": "var",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q025-B",
+      "question_id": "q-Q025",
+      "option_key": "B",
+      "option_text": "let",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q025-C",
+      "question_id": "q-Q025",
+      "option_key": "C",
+      "option_text": "dim",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q025-D",
+      "question_id": "q-Q025",
+      "option_key": "D",
+      "option_text": "define",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q026-A",
+      "question_id": "q-Q026",
+      "option_key": "A",
+      "option_text": "getElementById",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q026-B",
+      "question_id": "q-Q026",
+      "option_key": "B",
+      "option_text": "queryAll",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q026-C",
+      "question_id": "q-Q026",
+      "option_key": "C",
+      "option_text": "selectId",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q026-D",
+      "question_id": "q-Q026",
+      "option_key": "D",
+      "option_text": "findId",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q027-A",
+      "question_id": "q-Q027",
+      "option_key": "A",
+      "option_text": "Converts JSON text to a value",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q027-B",
+      "question_id": "q-Q027",
+      "option_key": "B",
+      "option_text": "Creates CSS",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q027-C",
+      "question_id": "q-Q027",
+      "option_key": "C",
+      "option_text": "Sends email",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q027-D",
+      "question_id": "q-Q027",
+      "option_key": "D",
+      "option_text": "Deletes files",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q028-A",
+      "question_id": "q-Q028",
+      "option_key": "A",
+      "option_text": "Reusable UI piece",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q028-B",
+      "question_id": "q-Q028",
+      "option_key": "B",
+      "option_text": "Database table",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q028-C",
+      "question_id": "q-Q028",
+      "option_key": "C",
+      "option_text": "CSS selector",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q028-D",
+      "question_id": "q-Q028",
+      "option_key": "D",
+      "option_text": "Server port",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q029-A",
+      "question_id": "q-Q029",
+      "option_key": "A",
+      "option_text": "useFetch",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q029-B",
+      "question_id": "q-Q029",
+      "option_key": "B",
+      "option_text": "useState",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q029-C",
+      "question_id": "q-Q029",
+      "option_key": "C",
+      "option_text": "useRoute",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q029-D",
+      "question_id": "q-Q029",
+      "option_key": "D",
+      "option_text": "useHTML",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q030-A",
+      "question_id": "q-Q030",
+      "option_key": "A",
+      "option_text": "JavaScript XML syntax",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q030-B",
+      "question_id": "q-Q030",
+      "option_key": "B",
+      "option_text": "A database",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q030-C",
+      "question_id": "q-Q030",
+      "option_key": "C",
+      "option_text": "A network protocol",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q030-D",
+      "question_id": "q-Q030",
+      "option_key": "D",
+      "option_text": "A CSS framework",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q031-A",
+      "question_id": "q-Q031",
+      "option_key": "A",
+      "option_text": "A social engineering attack",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q031-B",
+      "question_id": "q-Q031",
+      "option_key": "B",
+      "option_text": "A backup method",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q031-C",
+      "question_id": "q-Q031",
+      "option_key": "C",
+      "option_text": "A firewall rule",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q031-D",
+      "question_id": "q-Q031",
+      "option_key": "D",
+      "option_text": "A coding language",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q032-A",
+      "question_id": "q-Q032",
+      "option_key": "A",
+      "option_text": "Multiple verification factors",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q032-B",
+      "question_id": "q-Q032",
+      "option_key": "B",
+      "option_text": "More file storage",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q032-C",
+      "question_id": "q-Q032",
+      "option_key": "C",
+      "option_text": "Faster CPU",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q032-D",
+      "question_id": "q-Q032",
+      "option_key": "D",
+      "option_text": "Public access",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q033-A",
+      "question_id": "q-Q033",
+      "option_key": "A",
+      "option_text": "Patch vulnerabilities",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q033-B",
+      "question_id": "q-Q033",
+      "option_key": "B",
+      "option_text": "Reduce passwords",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q033-C",
+      "question_id": "q-Q033",
+      "option_key": "C",
+      "option_text": "Disable backups",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q033-D",
+      "question_id": "q-Q033",
+      "option_key": "D",
+      "option_text": "Share accounts",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q034-A",
+      "question_id": "q-Q034",
+      "option_key": "A",
+      "option_text": "ls",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q034-B",
+      "question_id": "q-Q034",
+      "option_key": "B",
+      "option_text": "pwd",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q034-C",
+      "question_id": "q-Q034",
+      "option_key": "C",
+      "option_text": "cd",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q034-D",
+      "question_id": "q-Q034",
+      "option_key": "D",
+      "option_text": "mkdir",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q035-A",
+      "question_id": "q-Q035",
+      "option_key": "A",
+      "option_text": "grep",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q035-B",
+      "question_id": "q-Q035",
+      "option_key": "B",
+      "option_text": "pwd",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q035-C",
+      "question_id": "q-Q035",
+      "option_key": "C",
+      "option_text": "rm",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q035-D",
+      "question_id": "q-Q035",
+      "option_key": "D",
+      "option_text": "cat",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q036-A",
+      "question_id": "q-Q036",
+      "option_key": "A",
+      "option_text": "mv",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q036-B",
+      "question_id": "q-Q036",
+      "option_key": "B",
+      "option_text": "touch",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q036-C",
+      "question_id": "q-Q036",
+      "option_key": "C",
+      "option_text": "cd",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q036-D",
+      "question_id": "q-Q036",
+      "option_key": "D",
+      "option_text": "echo",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q037-A",
+      "question_id": "q-Q037",
+      "option_key": "A",
+      "option_text": "Interrupting",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q037-B",
+      "question_id": "q-Q037",
+      "option_key": "B",
+      "option_text": "Listening and confirming understanding",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q037-C",
+      "question_id": "q-Q037",
+      "option_key": "C",
+      "option_text": "Ignoring feedback",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q037-D",
+      "question_id": "q-Q037",
+      "option_key": "D",
+      "option_text": "Speaking louder",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q038-A",
+      "question_id": "q-Q038",
+      "option_key": "A",
+      "option_text": "Clear subject and concise message",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q038-B",
+      "question_id": "q-Q038",
+      "option_key": "B",
+      "option_text": "All caps",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q038-C",
+      "question_id": "q-Q038",
+      "option_key": "C",
+      "option_text": "No greeting ever",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q038-D",
+      "question_id": "q-Q038",
+      "option_key": "D",
+      "option_text": "Unrelated details",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q039-A",
+      "question_id": "q-Q039",
+      "option_key": "A",
+      "option_text": "Jargon only",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q039-B",
+      "question_id": "q-Q039",
+      "option_key": "B",
+      "option_text": "Examples and structure",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q039-C",
+      "question_id": "q-Q039",
+      "option_key": "C",
+      "option_text": "Speaking faster",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q039-D",
+      "question_id": "q-Q039",
+      "option_key": "D",
+      "option_text": "Avoiding questions",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q040-A",
+      "question_id": "q-Q040",
+      "option_key": "A",
+      "option_text": "Define the problem",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q040-B",
+      "question_id": "q-Q040",
+      "option_key": "B",
+      "option_text": "Guess randomly",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q040-C",
+      "question_id": "q-Q040",
+      "option_key": "C",
+      "option_text": "Ignore constraints",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q040-D",
+      "question_id": "q-Q040",
+      "option_key": "D",
+      "option_text": "Choose a solution immediately",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q041-A",
+      "question_id": "q-Q041",
+      "option_key": "A",
+      "option_text": "Make it manageable",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q041-B",
+      "question_id": "q-Q041",
+      "option_key": "B",
+      "option_text": "Make it impossible",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q041-C",
+      "question_id": "q-Q041",
+      "option_key": "C",
+      "option_text": "Hide errors",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q041-D",
+      "question_id": "q-Q041",
+      "option_key": "D",
+      "option_text": "Avoid planning",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q042-A",
+      "question_id": "q-Q042",
+      "option_key": "A",
+      "option_text": "Review results",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q042-B",
+      "question_id": "q-Q042",
+      "option_key": "B",
+      "option_text": "Delete evidence",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q042-C",
+      "question_id": "q-Q042",
+      "option_key": "C",
+      "option_text": "Never revise",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q042-D",
+      "question_id": "q-Q042",
+      "option_key": "D",
+      "option_text": "Ignore feedback",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q043-A",
+      "question_id": "q-Q043",
+      "option_key": "A",
+      "option_text": "Clear roles and communication",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q043-B",
+      "question_id": "q-Q043",
+      "option_key": "B",
+      "option_text": "Working against others",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q043-C",
+      "question_id": "q-Q043",
+      "option_key": "C",
+      "option_text": "Hiding updates",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q043-D",
+      "question_id": "q-Q043",
+      "option_key": "D",
+      "option_text": "Ignoring deadlines",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q044-A",
+      "question_id": "q-Q044",
+      "option_key": "A",
+      "option_text": "Discuss evidence respectfully",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q044-B",
+      "question_id": "q-Q044",
+      "option_key": "B",
+      "option_text": "Personal attacks",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q044-C",
+      "question_id": "q-Q044",
+      "option_key": "C",
+      "option_text": "Stop communicating",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q044-D",
+      "question_id": "q-Q044",
+      "option_key": "D",
+      "option_text": "Ignore the issue",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q045-A",
+      "question_id": "q-Q045",
+      "option_key": "A",
+      "option_text": "Working together toward a goal",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q045-B",
+      "question_id": "q-Q045",
+      "option_key": "B",
+      "option_text": "Working alone always",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q045-C",
+      "question_id": "q-Q045",
+      "option_key": "C",
+      "option_text": "Avoiding responsibility",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q045-D",
+      "question_id": "q-Q045",
+      "option_key": "D",
+      "option_text": "Competing internally",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q046-A",
+      "question_id": "q-Q046",
+      "option_key": "A",
+      "option_text": "Evaluate evidence",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q046-B",
+      "question_id": "q-Q046",
+      "option_key": "B",
+      "option_text": "Share immediately",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q046-C",
+      "question_id": "q-Q046",
+      "option_key": "C",
+      "option_text": "Assume it is true",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q046-D",
+      "question_id": "q-Q046",
+      "option_key": "D",
+      "option_text": "Ignore sources",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q047-A",
+      "question_id": "q-Q047",
+      "option_key": "A",
+      "option_text": "A systematic preference or tendency",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q047-B",
+      "question_id": "q-Q047",
+      "option_key": "B",
+      "option_text": "A random number",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q047-C",
+      "question_id": "q-Q047",
+      "option_key": "C",
+      "option_text": "A file type",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q047-D",
+      "question_id": "q-Q047",
+      "option_key": "D",
+      "option_text": "A coding loop",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q048-A",
+      "question_id": "q-Q048",
+      "option_key": "A",
+      "option_text": "To assess reliability and perspective",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q048-B",
+      "question_id": "q-Q048",
+      "option_key": "B",
+      "option_text": "To increase confusion only",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q048-C",
+      "question_id": "q-Q048",
+      "option_key": "C",
+      "option_text": "To avoid facts",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q048-D",
+      "question_id": "q-Q048",
+      "option_key": "D",
+      "option_text": "To copy text",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q049-A",
+      "question_id": "q-Q049",
+      "option_key": "A",
+      "option_text": "Adjusting approach when conditions change",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q049-B",
+      "question_id": "q-Q049",
+      "option_key": "B",
+      "option_text": "Refusing all changes",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q049-C",
+      "question_id": "q-Q049",
+      "option_key": "C",
+      "option_text": "Avoiding feedback",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q049-D",
+      "question_id": "q-Q049",
+      "option_key": "D",
+      "option_text": "Repeating mistakes",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q050-A",
+      "question_id": "q-Q050",
+      "option_key": "A",
+      "option_text": "Use it to improve",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q050-B",
+      "question_id": "q-Q050",
+      "option_key": "B",
+      "option_text": "Ignore it always",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q050-C",
+      "question_id": "q-Q050",
+      "option_key": "C",
+      "option_text": "Blame others",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q050-D",
+      "question_id": "q-Q050",
+      "option_key": "D",
+      "option_text": "Stop learning",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q051-A",
+      "question_id": "q-Q051",
+      "option_key": "A",
+      "option_text": "To respond to changing needs",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q051-B",
+      "question_id": "q-Q051",
+      "option_key": "B",
+      "option_text": "To avoid all work",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q051-C",
+      "question_id": "q-Q051",
+      "option_key": "C",
+      "option_text": "To remove teamwork",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q051-D",
+      "question_id": "q-Q051",
+      "option_key": "D",
+      "option_text": "To stop problem solving",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q052-A",
+      "question_id": "q-Q052",
+      "option_key": "A",
+      "option_text": "Urgency and importance matrix",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q052-B",
+      "question_id": "q-Q052",
+      "option_key": "B",
+      "option_text": "Random selection",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q052-C",
+      "question_id": "q-Q052",
+      "option_key": "C",
+      "option_text": "Doing easiest only",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q052-D",
+      "question_id": "q-Q052",
+      "option_key": "D",
+      "option_text": "No planning",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q053-A",
+      "question_id": "q-Q053",
+      "option_key": "A",
+      "option_text": "Break work into timed steps",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q053-B",
+      "question_id": "q-Q053",
+      "option_key": "B",
+      "option_text": "Schedule every minute without breaks",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q053-C",
+      "question_id": "q-Q053",
+      "option_key": "C",
+      "option_text": "Ignore deadlines",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q053-D",
+      "question_id": "q-Q053",
+      "option_key": "D",
+      "option_text": "Do all tasks at once",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q054-A",
+      "question_id": "q-Q054",
+      "option_key": "A",
+      "option_text": "Handle unexpected delays",
+      "is_correct": true
+    },
+    {
+      "id": "q-Q054-B",
+      "question_id": "q-Q054",
+      "option_key": "B",
+      "option_text": "Waste all time",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q054-C",
+      "question_id": "q-Q054",
+      "option_key": "C",
+      "option_text": "Avoid priorities",
+      "is_correct": false
+    },
+    {
+      "id": "q-Q054-D",
+      "question_id": "q-Q054",
+      "option_key": "D",
+      "option_text": "Increase errors",
+      "is_correct": false
+    }
+  ],
+  "assessment_attempts": [
+    {
+      "id": "att-2f97ef02-5d2d-4280-bfcd-ed35fa4f1929",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "category_id": "cat-SK01",
+      "skill_id": "skill-SK01",
+      "status": "completed",
+      "total_questions": 3,
+      "correct_answers": 2,
+      "incorrect_answers": 1,
+      "score_percentage": 66.7,
+      "skill_level": 4,
+      "skill_level_label": "Advanced",
+      "started_at": "2026-12-14T16:23:37.015Z",
+      "completed_at": "2026-12-14T16:23:42.034Z"
+    }
+  ],
+  "assessment_answers": [
+    {
+      "id": "ans-713dbb2a-9250-41c8-8298-e4f8a8bc5f01",
+      "attempt_id": "att-2f97ef02-5d2d-4280-bfcd-ed35fa4f1929",
+      "question_id": "q-Q001",
+      "selected_option": "B",
+      "is_correct": true
+    },
+    {
+      "id": "ans-a8499b28-28d6-4af1-ba2d-e6053a5a6815",
+      "attempt_id": "att-2f97ef02-5d2d-4280-bfcd-ed35fa4f1929",
+      "question_id": "q-Q002",
+      "selected_option": "C",
+      "is_correct": true
+    },
+    {
+      "id": "ans-0815132a-6be2-4e18-a125-188e3d97a695",
+      "attempt_id": "att-2f97ef02-5d2d-4280-bfcd-ed35fa4f1929",
+      "question_id": "q-Q003",
+      "selected_option": "D",
+      "is_correct": false
+    }
+  ],
+  "career_roles": [
+    {
+      "id": "career-data-analyst",
+      "slug": "data-analyst",
+      "title": "Data Analyst",
+      "domain": "Data Analytics",
+      "description": "Transform raw operational and academic datasets into clear reports, KPI dashboards, and actionable business insights using SQL, spreadsheets, Python, and BI tools.",
+      "qualifications": "B.Tech / B.Sc / BCA / MCA in CS, IT, Data Science, or Statistics with analytical project portfolio.",
+      "salary_outlook": "Entry-level: $55k–$80k / ₹4.5–8.5 LPA",
+      "is_active": true
+    },
+    {
+      "id": "career-data-scientist",
+      "slug": "data-scientist",
+      "title": "Data Scientist",
+      "domain": "Artificial Intelligence",
+      "description": "Design statistical experiments, predictive machine learning models, and data-driven features to solve complex forecasting and classification problems.",
+      "qualifications": "B.Tech / M.Sc / MCA in Data Science, AI, Mathematics, or Computer Science.",
+      "salary_outlook": "Entry-level: $75k–$110k / ₹7–14 LPA",
+      "is_active": true
+    },
+    {
+      "id": "career-ml-engineer",
+      "slug": "machine-learning-engineer",
+      "title": "Machine Learning Engineer",
+      "domain": "Artificial Intelligence",
+      "description": "Build, evaluate, optimize, and deploy scalable machine learning pipelines and production inference services.",
+      "qualifications": "B.Tech / B.E. in AI/ML or Computer Science with strong Python, algorithms, and ML deployment projects.",
+      "salary_outlook": "Entry-level: $85k–$125k / ₹8–16 LPA",
+      "is_active": true
+    },
+    {
+      "id": "career-python-developer",
+      "slug": "python-developer",
+      "title": "Python Developer",
+      "domain": "Software Development",
+      "description": "Develop clean backend services, REST APIs, automation scripts, and data-processing pipelines using Python and relational databases.",
+      "qualifications": "B.Tech / BCA / MCA / B.Sc CS with solid programming and database fundamentals.",
+      "salary_outlook": "Entry-level: $65k–$95k / ₹5–10 LPA",
+      "is_active": true
+    },
+    {
+      "id": "career-frontend-developer",
+      "slug": "frontend-developer",
+      "title": "Frontend Developer",
+      "domain": "Web Development",
+      "description": "Craft responsive, accessible, interactive browser applications using semantic HTML, modern CSS, JavaScript, and React.",
+      "qualifications": "Degree in CS/IT or equivalent web portfolio demonstrating responsive UI engineering.",
+      "salary_outlook": "Entry-level: $60k–$92k / ₹4.5–9.5 LPA",
+      "is_active": true
+    },
+    {
+      "id": "career-backend-developer",
+      "slug": "backend-developer",
+      "title": "Backend Developer",
+      "domain": "Software Development",
+      "description": "Architect secure APIs, relational data schemas, authentication flows, and server infrastructure in Python and Linux environments.",
+      "qualifications": "B.Tech / MCA / B.Sc CS with API design, SQL optimization, and system security coursework.",
+      "salary_outlook": "Entry-level: $70k–$102k / ₹5.5–11 LPA",
+      "is_active": true
+    },
+    {
+      "id": "career-fullstack-developer",
+      "slug": "full-stack-developer",
+      "title": "Full Stack Developer",
+      "domain": "Web Development",
+      "description": "Deliver end-to-end web products across frontend interfaces, backend APIs, relational databases, and collaborative software releases.",
+      "qualifications": "B.Tech / BCA / MCA with full-stack deployed web applications.",
+      "salary_outlook": "Entry-level: $72k–$108k / ₹6–12 LPA",
+      "is_active": true
+    },
+    {
+      "id": "career-cybersecurity-analyst",
+      "slug": "cybersecurity-analyst",
+      "title": "Cybersecurity Analyst",
+      "domain": "Cybersecurity",
+      "description": "Monitor security posture, analyze threats, harden Linux systems, enforce access controls, and respond to security incidents.",
+      "qualifications": "B.Tech / BCA in Cybersecurity or CS with Linux, networking, and security lab experience.",
+      "salary_outlook": "Entry-level: $70k–$105k / ₹5.5–11 LPA",
+      "is_active": true
+    },
+    {
+      "id": "career-business-analyst",
+      "slug": "business-analyst",
+      "title": "Business Analyst",
+      "domain": "Business Analytics",
+      "description": "Bridge stakeholders and engineering teams by translating business questions into data analyses, KPIs, and clear executive recommendations.",
+      "qualifications": "B.Tech / BBA / BCA / MBA with strong analytical, BI, and stakeholder communication skills.",
+      "salary_outlook": "Entry-level: $58k–$85k / ₹4.5–9 LPA",
+      "is_active": true
+    }
+  ],
+  "career_skill_requirements": [
+    {
+      "id": "csr-data-analyst-SK01",
+      "career_id": "career-data-analyst",
+      "skill_id": "skill-SK01",
+      "required_level": 4,
+      "weight": 1.2,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-data-analyst-SK02",
+      "career_id": "career-data-analyst",
+      "skill_id": "skill-SK02",
+      "required_level": 4,
+      "weight": 1.3,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-data-analyst-SK03",
+      "career_id": "career-data-analyst",
+      "skill_id": "skill-SK03",
+      "required_level": 4,
+      "weight": 1.1,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-data-analyst-SK04",
+      "career_id": "career-data-analyst",
+      "skill_id": "skill-SK04",
+      "required_level": 4,
+      "weight": 1.2,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-data-analyst-SK05",
+      "career_id": "career-data-analyst",
+      "skill_id": "skill-SK05",
+      "required_level": 4,
+      "weight": 1.1,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-data-analyst-SK13",
+      "career_id": "career-data-analyst",
+      "skill_id": "skill-SK13",
+      "required_level": 4,
+      "weight": 1,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-data-analyst-SK14",
+      "career_id": "career-data-analyst",
+      "skill_id": "skill-SK14",
+      "required_level": 4,
+      "weight": 1,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-data-scientist-SK01",
+      "career_id": "career-data-scientist",
+      "skill_id": "skill-SK01",
+      "required_level": 5,
+      "weight": 1.3,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-data-scientist-SK05",
+      "career_id": "career-data-scientist",
+      "skill_id": "skill-SK05",
+      "required_level": 5,
+      "weight": 1.3,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-data-scientist-SK06",
+      "career_id": "career-data-scientist",
+      "skill_id": "skill-SK06",
+      "required_level": 4,
+      "weight": 1.4,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-data-scientist-SK02",
+      "career_id": "career-data-scientist",
+      "skill_id": "skill-SK02",
+      "required_level": 4,
+      "weight": 1.1,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-data-scientist-SK16",
+      "career_id": "career-data-scientist",
+      "skill_id": "skill-SK16",
+      "required_level": 4,
+      "weight": 1,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-data-scientist-SK13",
+      "career_id": "career-data-scientist",
+      "skill_id": "skill-SK13",
+      "required_level": 3,
+      "weight": 0.9,
+      "is_mandatory": false
+    },
+    {
+      "id": "csr-machine-learning-engineer-SK01",
+      "career_id": "career-ml-engineer",
+      "skill_id": "skill-SK01",
+      "required_level": 5,
+      "weight": 1.4,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-machine-learning-engineer-SK06",
+      "career_id": "career-ml-engineer",
+      "skill_id": "skill-SK06",
+      "required_level": 5,
+      "weight": 1.4,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-machine-learning-engineer-SK05",
+      "career_id": "career-ml-engineer",
+      "skill_id": "skill-SK05",
+      "required_level": 4,
+      "weight": 1.1,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-machine-learning-engineer-SK02",
+      "career_id": "career-ml-engineer",
+      "skill_id": "skill-SK02",
+      "required_level": 3,
+      "weight": 0.9,
+      "is_mandatory": false
+    },
+    {
+      "id": "csr-machine-learning-engineer-SK12",
+      "career_id": "career-ml-engineer",
+      "skill_id": "skill-SK12",
+      "required_level": 3,
+      "weight": 1,
+      "is_mandatory": false
+    },
+    {
+      "id": "csr-machine-learning-engineer-SK14",
+      "career_id": "career-ml-engineer",
+      "skill_id": "skill-SK14",
+      "required_level": 4,
+      "weight": 1,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-python-developer-SK01",
+      "career_id": "career-python-developer",
+      "skill_id": "skill-SK01",
+      "required_level": 5,
+      "weight": 1.4,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-python-developer-SK02",
+      "career_id": "career-python-developer",
+      "skill_id": "skill-SK02",
+      "required_level": 4,
+      "weight": 1.2,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-python-developer-SK12",
+      "career_id": "career-python-developer",
+      "skill_id": "skill-SK12",
+      "required_level": 3,
+      "weight": 1,
+      "is_mandatory": false
+    },
+    {
+      "id": "csr-python-developer-SK14",
+      "career_id": "career-python-developer",
+      "skill_id": "skill-SK14",
+      "required_level": 4,
+      "weight": 1.1,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-python-developer-SK15",
+      "career_id": "career-python-developer",
+      "skill_id": "skill-SK15",
+      "required_level": 4,
+      "weight": 0.9,
+      "is_mandatory": false
+    },
+    {
+      "id": "csr-python-developer-SK18",
+      "career_id": "career-python-developer",
+      "skill_id": "skill-SK18",
+      "required_level": 3,
+      "weight": 0.8,
+      "is_mandatory": false
+    },
+    {
+      "id": "csr-frontend-developer-SK07",
+      "career_id": "career-frontend-developer",
+      "skill_id": "skill-SK07",
+      "required_level": 5,
+      "weight": 1.2,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-frontend-developer-SK08",
+      "career_id": "career-frontend-developer",
+      "skill_id": "skill-SK08",
+      "required_level": 5,
+      "weight": 1.2,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-frontend-developer-SK09",
+      "career_id": "career-frontend-developer",
+      "skill_id": "skill-SK09",
+      "required_level": 5,
+      "weight": 1.4,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-frontend-developer-SK10",
+      "career_id": "career-frontend-developer",
+      "skill_id": "skill-SK10",
+      "required_level": 4,
+      "weight": 1.3,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-frontend-developer-SK14",
+      "career_id": "career-frontend-developer",
+      "skill_id": "skill-SK14",
+      "required_level": 4,
+      "weight": 1,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-frontend-developer-SK13",
+      "career_id": "career-frontend-developer",
+      "skill_id": "skill-SK13",
+      "required_level": 3,
+      "weight": 0.9,
+      "is_mandatory": false
+    },
+    {
+      "id": "csr-backend-developer-SK01",
+      "career_id": "career-backend-developer",
+      "skill_id": "skill-SK01",
+      "required_level": 4,
+      "weight": 1.3,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-backend-developer-SK02",
+      "career_id": "career-backend-developer",
+      "skill_id": "skill-SK02",
+      "required_level": 5,
+      "weight": 1.4,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-backend-developer-SK12",
+      "career_id": "career-backend-developer",
+      "skill_id": "skill-SK12",
+      "required_level": 4,
+      "weight": 1.2,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-backend-developer-SK11",
+      "career_id": "career-backend-developer",
+      "skill_id": "skill-SK11",
+      "required_level": 3,
+      "weight": 1,
+      "is_mandatory": false
+    },
+    {
+      "id": "csr-backend-developer-SK09",
+      "career_id": "career-backend-developer",
+      "skill_id": "skill-SK09",
+      "required_level": 3,
+      "weight": 0.8,
+      "is_mandatory": false
+    },
+    {
+      "id": "csr-backend-developer-SK14",
+      "career_id": "career-backend-developer",
+      "skill_id": "skill-SK14",
+      "required_level": 4,
+      "weight": 1,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-full-stack-developer-SK07",
+      "career_id": "career-fullstack-developer",
+      "skill_id": "skill-SK07",
+      "required_level": 4,
+      "weight": 1,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-full-stack-developer-SK08",
+      "career_id": "career-fullstack-developer",
+      "skill_id": "skill-SK08",
+      "required_level": 4,
+      "weight": 1,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-full-stack-developer-SK09",
+      "career_id": "career-fullstack-developer",
+      "skill_id": "skill-SK09",
+      "required_level": 5,
+      "weight": 1.3,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-full-stack-developer-SK10",
+      "career_id": "career-fullstack-developer",
+      "skill_id": "skill-SK10",
+      "required_level": 4,
+      "weight": 1.2,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-full-stack-developer-SK01",
+      "career_id": "career-fullstack-developer",
+      "skill_id": "skill-SK01",
+      "required_level": 4,
+      "weight": 1.2,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-full-stack-developer-SK02",
+      "career_id": "career-fullstack-developer",
+      "skill_id": "skill-SK02",
+      "required_level": 4,
+      "weight": 1.2,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-full-stack-developer-SK15",
+      "career_id": "career-fullstack-developer",
+      "skill_id": "skill-SK15",
+      "required_level": 4,
+      "weight": 1,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-cybersecurity-analyst-SK11",
+      "career_id": "career-cybersecurity-analyst",
+      "skill_id": "skill-SK11",
+      "required_level": 5,
+      "weight": 1.5,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-cybersecurity-analyst-SK12",
+      "career_id": "career-cybersecurity-analyst",
+      "skill_id": "skill-SK12",
+      "required_level": 4,
+      "weight": 1.3,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-cybersecurity-analyst-SK01",
+      "career_id": "career-cybersecurity-analyst",
+      "skill_id": "skill-SK01",
+      "required_level": 3,
+      "weight": 1,
+      "is_mandatory": false
+    },
+    {
+      "id": "csr-cybersecurity-analyst-SK16",
+      "career_id": "career-cybersecurity-analyst",
+      "skill_id": "skill-SK16",
+      "required_level": 4,
+      "weight": 1.1,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-cybersecurity-analyst-SK14",
+      "career_id": "career-cybersecurity-analyst",
+      "skill_id": "skill-SK14",
+      "required_level": 4,
+      "weight": 1.1,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-cybersecurity-analyst-SK17",
+      "career_id": "career-cybersecurity-analyst",
+      "skill_id": "skill-SK17",
+      "required_level": 4,
+      "weight": 1,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-business-analyst-SK03",
+      "career_id": "career-business-analyst",
+      "skill_id": "skill-SK03",
+      "required_level": 5,
+      "weight": 1.3,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-business-analyst-SK02",
+      "career_id": "career-business-analyst",
+      "skill_id": "skill-SK02",
+      "required_level": 4,
+      "weight": 1.2,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-business-analyst-SK04",
+      "career_id": "career-business-analyst",
+      "skill_id": "skill-SK04",
+      "required_level": 4,
+      "weight": 1.2,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-business-analyst-SK05",
+      "career_id": "career-business-analyst",
+      "skill_id": "skill-SK05",
+      "required_level": 3,
+      "weight": 1,
+      "is_mandatory": false
+    },
+    {
+      "id": "csr-business-analyst-SK13",
+      "career_id": "career-business-analyst",
+      "skill_id": "skill-SK13",
+      "required_level": 5,
+      "weight": 1.3,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-business-analyst-SK16",
+      "career_id": "career-business-analyst",
+      "skill_id": "skill-SK16",
+      "required_level": 4,
+      "weight": 1.1,
+      "is_mandatory": true
+    },
+    {
+      "id": "csr-business-analyst-SK18",
+      "career_id": "career-business-analyst",
+      "skill_id": "skill-SK18",
+      "required_level": 4,
+      "weight": 1,
+      "is_mandatory": true
+    }
+  ],
+  "career_recommendations": [
+    {
+      "id": "rec-9662163c-73cd-4132-978a-9fa2e2a99b58",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "career_id": "career-python-developer",
+      "match_percentage": 23.9,
+      "technical_match_pct": 31.1,
+      "soft_match_pct": 0,
+      "interest_match_pct": 35,
+      "matching_skills": [],
+      "missing_skills": [
+        "SQL (Gap: 4)",
+        "Problem Solving (Gap: 4)",
+        "Teamwork (Gap: 4)",
+        "Linux (Gap: 3)",
+        "Time Management (Gap: 3)",
+        "Python Programming (Gap: 1)"
+      ],
+      "ai_explanation": null,
+      "created_at": "2026-12-14T16:24:07.499Z"
+    },
+    {
+      "id": "rec-7c8e6c50-44a1-44fa-8986-d424e24c117e",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "career_id": "career-cybersecurity-analyst",
+      "match_percentage": 21,
+      "technical_match_pct": 26.3,
+      "soft_match_pct": 0,
+      "interest_match_pct": 35,
+      "matching_skills": [
+        "Python Programming"
+      ],
+      "missing_skills": [
+        "Cybersecurity Fundamentals (Gap: 5)",
+        "Linux (Gap: 4)",
+        "Critical Thinking (Gap: 4)",
+        "Problem Solving (Gap: 4)",
+        "Adaptability (Gap: 4)"
+      ],
+      "ai_explanation": null,
+      "created_at": "2026-12-14T16:24:07.499Z"
+    },
+    {
+      "id": "rec-d5dbb056-ce77-412b-a1b1-5080230d1660",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "career_id": "career-backend-developer",
+      "match_percentage": 18.9,
+      "technical_match_pct": 22.8,
+      "soft_match_pct": 0,
+      "interest_match_pct": 35,
+      "matching_skills": [
+        "Python Programming"
+      ],
+      "missing_skills": [
+        "SQL (Gap: 5)",
+        "Linux (Gap: 4)",
+        "Problem Solving (Gap: 4)",
+        "Cybersecurity Fundamentals (Gap: 3)",
+        "JavaScript (Gap: 3)"
+      ],
+      "ai_explanation": null,
+      "created_at": "2026-12-14T16:24:07.499Z"
+    },
+    {
+      "id": "rec-71184ed2-5085-4317-b770-23f81ef51a9a",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "career_id": "career-data-scientist",
+      "match_percentage": 17.5,
+      "technical_match_pct": 20.4,
+      "soft_match_pct": 0,
+      "interest_match_pct": 35,
+      "matching_skills": [],
+      "missing_skills": [
+        "Statistics (Gap: 5)",
+        "Machine Learning (Gap: 4)",
+        "SQL (Gap: 4)",
+        "Critical Thinking (Gap: 4)",
+        "Communication (Gap: 3)",
+        "Python Programming (Gap: 1)"
+      ],
+      "ai_explanation": null,
+      "created_at": "2026-12-14T16:24:07.499Z"
+    },
+    {
+      "id": "rec-c127cf36-154a-400e-8e82-4d01af2d7415",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "career_id": "career-data-analyst",
+      "match_percentage": 17.4,
+      "technical_match_pct": 20.3,
+      "soft_match_pct": 0,
+      "interest_match_pct": 35,
+      "matching_skills": [
+        "Python Programming"
+      ],
+      "missing_skills": [
+        "SQL (Gap: 4)",
+        "Power BI (Gap: 4)",
+        "Excel (Gap: 4)",
+        "Statistics (Gap: 4)",
+        "Communication (Gap: 4)",
+        "Problem Solving (Gap: 4)"
+      ],
+      "ai_explanation": null,
+      "created_at": "2026-12-14T16:24:07.499Z"
+    },
+    {
+      "id": "rec-0b647647-f78b-4cfd-bea4-8a300c623833",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "career_id": "career-ml-engineer",
+      "match_percentage": 16.8,
+      "technical_match_pct": 19.3,
+      "soft_match_pct": 0,
+      "interest_match_pct": 35,
+      "matching_skills": [],
+      "missing_skills": [
+        "Machine Learning (Gap: 5)",
+        "Statistics (Gap: 4)",
+        "Problem Solving (Gap: 4)",
+        "Linux (Gap: 3)",
+        "SQL (Gap: 3)",
+        "Python Programming (Gap: 1)"
+      ],
+      "ai_explanation": null,
+      "created_at": "2026-12-14T16:24:07.499Z"
+    },
+    {
+      "id": "rec-23039690-29e6-4887-a2f6-fe780f6410f4",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "career_id": "career-fullstack-developer",
+      "match_percentage": 15.7,
+      "technical_match_pct": 17.4,
+      "soft_match_pct": 0,
+      "interest_match_pct": 35,
+      "matching_skills": [
+        "Python Programming"
+      ],
+      "missing_skills": [
+        "JavaScript (Gap: 5)",
+        "React (Gap: 4)",
+        "SQL (Gap: 4)",
+        "HTML (Gap: 4)",
+        "CSS (Gap: 4)",
+        "Teamwork (Gap: 4)"
+      ],
+      "ai_explanation": null,
+      "created_at": "2026-12-14T16:24:07.499Z"
+    },
+    {
+      "id": "rec-1c4f8490-2aa6-41e8-811e-ac559e12ba22",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "career_id": "career-frontend-developer",
+      "match_percentage": 5.3,
+      "technical_match_pct": 0,
+      "soft_match_pct": 0,
+      "interest_match_pct": 35,
+      "matching_skills": [],
+      "missing_skills": [
+        "JavaScript (Gap: 5)",
+        "HTML (Gap: 5)",
+        "CSS (Gap: 5)",
+        "React (Gap: 4)",
+        "Problem Solving (Gap: 4)",
+        "Communication (Gap: 3)"
+      ],
+      "ai_explanation": null,
+      "created_at": "2026-12-14T16:24:07.499Z"
+    },
+    {
+      "id": "rec-74a61e9a-2136-47e2-b2a1-56d7ac6101cd",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "career_id": "career-business-analyst",
+      "match_percentage": 5.3,
+      "technical_match_pct": 0,
+      "soft_match_pct": 0,
+      "interest_match_pct": 35,
+      "matching_skills": [],
+      "missing_skills": [
+        "Excel (Gap: 5)",
+        "Communication (Gap: 5)",
+        "SQL (Gap: 4)",
+        "Power BI (Gap: 4)",
+        "Critical Thinking (Gap: 4)",
+        "Time Management (Gap: 4)",
+        "Statistics (Gap: 3)"
+      ],
+      "ai_explanation": null,
+      "created_at": "2026-12-14T16:24:07.499Z"
+    }
+  ],
+  "learning_resources": [
+    {
+      "id": "res-LR001",
+      "code": "LR001",
+      "title": "Python for Everybody",
+      "url": "https://www.py4e.com/",
+      "skill_id": "skill-SK01",
+      "skill_name": "Python Programming",
+      "level": "Beginner",
+      "resource_type": "Course",
+      "is_verified": true
+    },
+    {
+      "id": "res-LR002",
+      "code": "LR002",
+      "title": "Official Python Tutorial",
+      "url": "https://docs.python.org/3/tutorial/",
+      "skill_id": "skill-SK01",
+      "skill_name": "Python Programming",
+      "level": "Beginner",
+      "resource_type": "Documentation",
+      "is_verified": true
+    },
+    {
+      "id": "res-LR003",
+      "code": "LR003",
+      "title": "SQLBolt",
+      "url": "https://sqlbolt.com/",
+      "skill_id": "skill-SK02",
+      "skill_name": "SQL",
+      "level": "Beginner",
+      "resource_type": "Interactive lessons",
+      "is_verified": true
+    },
+    {
+      "id": "res-LR004",
+      "code": "LR004",
+      "title": "Microsoft Excel Training",
+      "url": "https://support.microsoft.com/excel",
+      "skill_id": "skill-SK03",
+      "skill_name": "Excel",
+      "level": "Beginner",
+      "resource_type": "Documentation",
+      "is_verified": true
+    },
+    {
+      "id": "res-LR005",
+      "code": "LR005",
+      "title": "Microsoft Learn: Power BI",
+      "url": "https://learn.microsoft.com/power-bi/",
+      "skill_id": "skill-SK04",
+      "skill_name": "Power BI",
+      "level": "Beginner",
+      "resource_type": "Learning path",
+      "is_verified": true
+    },
+    {
+      "id": "res-LR006",
+      "code": "LR006",
+      "title": "Khan Academy Statistics",
+      "url": "https://www.khanacademy.org/math/statistics-probability",
+      "skill_id": "skill-SK05",
+      "skill_name": "Statistics",
+      "level": "Beginner",
+      "resource_type": "Course",
+      "is_verified": true
+    },
+    {
+      "id": "res-LR007",
+      "code": "LR007",
+      "title": "Google Machine Learning Crash Course",
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "skill_id": "skill-SK06",
+      "skill_name": "Machine Learning",
+      "level": "Intermediate",
+      "resource_type": "Course",
+      "is_verified": true
+    },
+    {
+      "id": "res-LR008",
+      "code": "LR008",
+      "title": "MDN HTML",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn/HTML",
+      "skill_id": "skill-SK07",
+      "skill_name": "HTML",
+      "level": "Beginner",
+      "resource_type": "Documentation",
+      "is_verified": true
+    },
+    {
+      "id": "res-LR009",
+      "code": "LR009",
+      "title": "MDN CSS",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS",
+      "skill_id": "skill-SK08",
+      "skill_name": "CSS",
+      "level": "Beginner",
+      "resource_type": "Documentation",
+      "is_verified": true
+    },
+    {
+      "id": "res-LR010",
+      "code": "LR010",
+      "title": "JavaScript Guide",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+      "skill_id": "skill-SK09",
+      "skill_name": "JavaScript",
+      "level": "Beginner",
+      "resource_type": "Documentation",
+      "is_verified": true
+    },
+    {
+      "id": "res-LR011",
+      "code": "LR011",
+      "title": "React Learn",
+      "url": "https://react.dev/learn",
+      "skill_id": "skill-SK10",
+      "skill_name": "React",
+      "level": "Beginner",
+      "resource_type": "Documentation",
+      "is_verified": true
+    },
+    {
+      "id": "res-LR012",
+      "code": "LR012",
+      "title": "Cisco Introduction to Cybersecurity",
+      "url": "https://www.netacad.com/courses/introduction-to-cybersecurity",
+      "skill_id": "skill-SK11",
+      "skill_name": "Cybersecurity Fundamentals",
+      "level": "Beginner",
+      "resource_type": "Course",
+      "is_verified": true
+    },
+    {
+      "id": "res-LR013",
+      "code": "LR013",
+      "title": "Linux Journey",
+      "url": "https://linuxjourney.com/",
+      "skill_id": "skill-SK12",
+      "skill_name": "Linux",
+      "level": "Beginner",
+      "resource_type": "Tutorial",
+      "is_verified": true
+    },
+    {
+      "id": "res-LR014",
+      "code": "LR014",
+      "title": "Purdue OWL: Professional Writing",
+      "url": "https://owl.purdue.edu/",
+      "skill_id": "skill-SK13",
+      "skill_name": "Communication",
+      "level": "Beginner",
+      "resource_type": "Reference",
+      "is_verified": true
+    },
+    {
+      "id": "res-LR015",
+      "code": "LR015",
+      "title": "OpenLearn: Problem Solving",
+      "url": "https://www.open.edu/openlearn/",
+      "skill_id": "skill-SK14",
+      "skill_name": "Problem Solving",
+      "level": "Beginner",
+      "resource_type": "Course",
+      "is_verified": true
+    },
+    {
+      "id": "res-LR016",
+      "code": "LR016",
+      "title": "Atlassian Team Playbook",
+      "url": "https://www.atlassian.com/team-playbook",
+      "skill_id": "skill-SK15",
+      "skill_name": "Teamwork",
+      "level": "Beginner",
+      "resource_type": "Guide",
+      "is_verified": true
+    },
+    {
+      "id": "res-LR017",
+      "code": "LR017",
+      "title": "Critical Thinking Web",
+      "url": "https://philosophy.hku.hk/think/",
+      "skill_id": "skill-SK16",
+      "skill_name": "Critical Thinking",
+      "level": "Beginner",
+      "resource_type": "Tutorial",
+      "is_verified": true
+    },
+    {
+      "id": "res-LR018",
+      "code": "LR018",
+      "title": "MindTools",
+      "url": "https://www.mindtools.com/",
+      "skill_id": "skill-SK18",
+      "skill_name": "Time Management",
+      "level": "Beginner",
+      "resource_type": "Guides",
+      "is_verified": true
+    },
+    {
+      "id": "res-LR019",
+      "code": "LR019",
+      "title": "MindTools: Adaptability & Change Management",
+      "url": "https://www.mindtools.com/pages/main/newMN_TCS.htm",
+      "skill_id": "skill-SK17",
+      "skill_name": "Adaptability",
+      "level": "Beginner",
+      "resource_type": "Guide",
+      "is_verified": true
+    },
+    {
+      "id": "res-LR020",
+      "code": "LR020",
+      "title": "Pandas Official Getting Started Tutorials",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
+      "skill_id": "skill-SK01",
+      "skill_name": "Python Programming",
+      "level": "Intermediate",
+      "resource_type": "Documentation",
+      "is_verified": true
+    },
+    {
+      "id": "res-LR021",
+      "code": "LR021",
+      "title": "PostgreSQL Official Tutorial",
+      "url": "https://www.postgresql.org/docs/current/tutorial.html",
+      "skill_id": "skill-SK02",
+      "skill_name": "SQL",
+      "level": "Intermediate",
+      "resource_type": "Documentation",
+      "is_verified": true
+    },
+    {
+      "id": "res-LR022",
+      "code": "LR022",
+      "title": "Scikit-learn User Guide",
+      "url": "https://scikit-learn.org/stable/user_guide.html",
+      "skill_id": "skill-SK06",
+      "skill_name": "Machine Learning",
+      "level": "Intermediate",
+      "resource_type": "Documentation",
+      "is_verified": true
+    }
+  ],
+  "learning_roadmaps": [],
+  "roadmap_tasks": [],
+  "notifications": [
+    {
+      "id": "notif-d9f42ef6-c40e-4f38-b64a-eb179f3a2701",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "title": "Python Programming Assessment Completed",
+      "message": "You scored 66.7% (2/3) and achieved Level 4: Advanced.",
+      "type": "success",
+      "is_read": false,
+      "created_at": "2026-12-14T16:23:42.034Z"
+    },
+    {
+      "id": "notif-d7f4a666-0687-435a-a1fb-1bf436e34c12",
+      "user_id": "usr-963c1cc7-afb2-41d3-b49c-2bfc3ec6b061",
+      "title": "Welcome to CampusSkill AI",
+      "message": "Complete your academic profile and take your first skill assessment to unlock personalized career matches.",
+      "type": "info",
+      "is_read": false,
+      "created_at": "2026-12-14T16:20:29.985Z"
+    }
+  ],
+  "admin_activity_logs": [],
+  "dataset_imports": [],
+  "research_dataset_records": [],
+  "settings": {
+    "technical_weight": 0.6,
+    "soft_weight": 0.25,
+    "interest_weight": 0.15,
+    "level_thresholds": {
+      "proficient_min": 80,
+      "advanced_min": 60,
+      "intermediate_min": 40,
+      "beginner_min": 20
+    }
+  }
+}

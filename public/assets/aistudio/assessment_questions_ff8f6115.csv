@@ -1,0 +1,55 @@
+question_id,skill_id,skill_name,question_text,option_a,option_b,option_c,option_d,correct_option,explanation,difficulty
+Q001,SK01,Python Programming,Which keyword defines a function in Python?,func,def,function,define,B,def starts a function definition.,Easy
+Q002,SK01,Python Programming,Which data type stores key-value pairs?,List,Tuple,Dictionary,Set,C,A dictionary stores key-value pairs.,Easy
+Q003,SK01,Python Programming,"What does len([2,4,6]) return?",2,3,6,Error,B,The list contains three elements.,Easy
+Q004,SK02,SQL,Which SQL command retrieves rows?,GET,SELECT,OPEN,FETCH ALL,B,SELECT retrieves data.,Easy
+Q005,SK02,SQL,Which clause filters rows?,ORDER BY,GROUP BY,WHERE,JOIN,C,WHERE filters rows.,Easy
+Q006,SK02,SQL,Which function counts rows?,SUM(),COUNT(),TOTAL(),NUMBER(),B,COUNT() returns a count.,Easy
+Q007,SK03,Excel,Which function adds values?,COUNT,SUM,MAX,IF,B,SUM adds numbers.,Easy
+Q008,SK03,Excel,Which symbol starts an Excel formula?,#,@,=,&,C,Excel formulas start with equals.,Easy
+Q009,SK03,Excel,Which feature summarizes data interactively?,WordArt,PivotTable,Spell Check,Freeze Pane,B,PivotTables summarize data.,Easy
+Q010,SK04,Power BI,What is Power BI mainly used for?,Video editing,Business intelligence,Operating systems,Email,B,Power BI supports analytics and dashboards.,Easy
+Q011,SK04,Power BI,Which view is used to create report visuals?,Report view,Model view only,Query view,Code view,A,Report view is used to build visuals.,Easy
+Q012,SK04,Power BI,What language is used for Power BI measures?,DAX,HTML,C,Bash,A,DAX defines measures and calculations.,Easy
+Q013,SK05,Statistics,What is the mean?,Middle value,Most frequent value,Sum divided by count,Largest value,C,Mean is arithmetic average.,Easy
+Q014,SK05,Statistics,Which measure is the middle value?,Mean,Median,Range,Variance,B,Median is the middle ordered value.,Easy
+Q015,SK05,Statistics,What does standard deviation describe?,Spread,Category,Total,Correlation only,A,Standard deviation measures dispersion.,Easy
+Q016,SK06,Machine Learning,What is supervised learning?,Learning with labelled examples,No data,Manual coding only,Data encryption,A,Supervised models learn from labelled examples.,Easy
+Q017,SK06,Machine Learning,Which task predicts a category?,Regression,Classification,Clustering,Sorting,B,Classification predicts classes.,Easy
+Q018,SK06,Machine Learning,What is overfitting?,Model performs well on new data,Model memorizes training patterns,Missing values,Slow internet,B,Overfitting harms generalization.,Easy
+Q019,SK07,HTML,What does HTML define?,Webpage structure,Database queries,Network routing,Image compression,A,HTML structures webpage content.,Easy
+Q020,SK07,HTML,Which tag creates a hyperlink?,<p>,<a>,<h1>,<img>,B,The anchor tag creates links.,Easy
+Q021,SK07,HTML,Which attribute provides image text alternative?,src,href,alt,class,C,alt provides alternative text.,Easy
+Q022,SK08,CSS,What does CSS control?,Page styling,Database storage,Server routing,Authentication,A,CSS styles web pages.,Easy
+Q023,SK08,CSS,Which property changes text color?,font-size,color,padding,display,B,color sets text color.,Easy
+Q024,SK08,CSS,Which layout system is one-dimensional?,Grid,Flexbox,Table,Float only,B,Flexbox lays out items along one axis.,Easy
+Q025,SK09,JavaScript,Which keyword declares a block-scoped variable?,var,let,dim,define,B,let is block-scoped.,Easy
+Q026,SK09,JavaScript,Which method selects an element by ID?,getElementById,queryAll,selectId,findId,A,getElementById selects by ID.,Easy
+Q027,SK09,JavaScript,What does JSON.parse do?,Converts JSON text to a value,Creates CSS,Sends email,Deletes files,A,JSON.parse parses JSON text.,Easy
+Q028,SK10,React,What is a React component?,Reusable UI piece,Database table,CSS selector,Server port,A,Components build reusable UI.,Easy
+Q029,SK10,React,Which hook manages local component state?,useFetch,useState,useRoute,useHTML,B,useState manages state.,Easy
+Q030,SK10,React,What is JSX?,JavaScript XML syntax,A database,A network protocol,A CSS framework,A,JSX describes UI in JavaScript.,Easy
+Q031,SK11,Cybersecurity Fundamentals,What is phishing?,A social engineering attack,A backup method,A firewall rule,A coding language,A,Phishing tricks users into revealing information.,Easy
+Q032,SK11,Cybersecurity Fundamentals,What does MFA add?,Multiple verification factors,More file storage,Faster CPU,Public access,A,MFA uses multiple factors.,Easy
+Q033,SK11,Cybersecurity Fundamentals,Why apply software updates?,Patch vulnerabilities,Reduce passwords,Disable backups,Share accounts,A,Updates often fix security flaws.,Easy
+Q034,SK12,Linux,Which command lists files?,ls,pwd,cd,mkdir,A,ls lists directory contents.,Easy
+Q035,SK12,Linux,Which command shows current directory?,grep,pwd,rm,cat,B,pwd prints working directory.,Easy
+Q036,SK12,Linux,Which command changes directory?,mv,touch,cd,echo,C,cd changes directory.,Easy
+Q037,SK13,Communication,What is active listening?,Interrupting,Listening and confirming understanding,Ignoring feedback,Speaking louder,B,Active listening checks understanding.,Easy
+Q038,SK13,Communication,Which is best in a professional email?,Clear subject and concise message,All caps,No greeting ever,Unrelated details,A,Clear writing improves communication.,Easy
+Q039,SK13,Communication,What helps explain a complex idea?,Jargon only,Examples and structure,Speaking faster,Avoiding questions,B,Examples make ideas easier to understand.,Easy
+Q040,SK14,Problem Solving,What is a useful first step?,Define the problem,Guess randomly,Ignore constraints,Choose a solution immediately,A,Define the problem before solving.,Easy
+Q041,SK14,Problem Solving,Why break a large task into smaller parts?,Make it manageable,Make it impossible,Hide errors,Avoid planning,A,Smaller steps are easier to handle.,Easy
+Q042,SK14,Problem Solving,What should you do after testing a solution?,Review results,Delete evidence,Never revise,Ignore feedback,A,Review helps improve solutions.,Easy
+Q043,SK15,Teamwork,What supports effective teamwork?,Clear roles and communication,Working against others,Hiding updates,Ignoring deadlines,A,Communication and clear roles help teams.,Easy
+Q044,SK15,Teamwork,How should disagreement be handled?,Discuss evidence respectfully,Personal attacks,Stop communicating,Ignore the issue,A,Respectful discussion helps resolve conflict.,Easy
+Q045,SK15,Teamwork,What is collaboration?,Working together toward a goal,Working alone always,Avoiding responsibility,Competing internally,A,Collaboration means working together.,Easy
+Q046,SK16,Critical Thinking,Which action checks a claim?,Evaluate evidence,Share immediately,Assume it is true,Ignore sources,A,Evidence evaluation supports critical thinking.,Easy
+Q047,SK16,Critical Thinking,What is a bias?,A systematic preference or tendency,A random number,A file type,A coding loop,A,Bias can affect judgement.,Easy
+Q048,SK16,Critical Thinking,Why compare multiple sources?,To assess reliability and perspective,To increase confusion only,To avoid facts,To copy text,A,Multiple sources help cross-check claims.,Easy
+Q049,SK17,Adaptability,What demonstrates adaptability?,Adjusting approach when conditions change,Refusing all changes,Avoiding feedback,Repeating mistakes,A,Adaptability means adjusting to change.,Easy
+Q050,SK17,Adaptability,What is a constructive response to feedback?,Use it to improve,Ignore it always,Blame others,Stop learning,A,Feedback can guide improvement.,Easy
+Q051,SK17,Adaptability,Why learn new tools?,To respond to changing needs,To avoid all work,To remove teamwork,To stop problem solving,A,New tools help meet changing requirements.,Easy
+Q052,SK18,Time Management,Which method prioritizes tasks?,Urgency and importance matrix,Random selection,Doing easiest only,No planning,A,Prioritization helps allocate time.,Easy
+Q053,SK18,Time Management,What is a realistic task plan?,Break work into timed steps,Schedule every minute without breaks,Ignore deadlines,Do all tasks at once,A,Small timed steps support planning.,Easy
+Q054,SK18,Time Management,Why include buffer time?,Handle unexpected delays,Waste all time,Avoid priorities,Increase errors,A,Buffers help manage uncertainty.,Easy

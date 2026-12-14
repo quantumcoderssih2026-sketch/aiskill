@@ -1,0 +1,490 @@
+:root {
+  --cs-primary: #5427c9;
+  --cs-primary-hover: #441db0;
+  --cs-secondary: #7650e8;
+  --cs-lavender: #f0ecfc;
+  --cs-lavender-soft: #f7f6fc;
+  --cs-surface: #ffffff;
+  --cs-border: #e7e3f5;
+  --cs-text: #17152a;
+  --cs-text-muted: #5f5b76;
+  --cs-success: #16a085;
+  --cs-warning: #d9820f;
+  --cs-error: #e74c3c;
+  --cs-font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --cs-font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --cs-font-mono: 'JetBrains Mono', monospace;
+}
+
+body {
+  font-family: var(--cs-font-body);
+  background-color: var(--cs-lavender-soft);
+  color: var(--cs-text);
+  line-height: 1.55;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6, .font-display {
+  font-family: var(--cs-font-display);
+  color: var(--cs-text);
+  letter-spacing: -0.02em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-mono-num {
+  font-family: var(--cs-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Bootstrap theme overrides */
+.btn {
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 0.55rem 1.15rem;
+  transition: transform 0.16s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.16s ease, border-color 0.16s ease;
+  white-space: nowrap;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn-primary {
+  background-color: var(--cs-primary);
+  border-color: var(--cs-primary);
+  color: #ffffff;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--cs-primary-hover);
+  border-color: var(--cs-primary-hover);
+  color: #ffffff;
+}
+
+.btn-outline-primary {
+  color: var(--cs-primary);
+  border-color: #d6ccf5;
+  background-color: #ffffff;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+  background-color: var(--cs-lavender);
+  border-color: var(--cs-primary);
+  color: var(--cs-primary);
+}
+
+.text-primary-cs {
+  color: var(--cs-primary) !important;
+}
+
+.bg-lavender-cs {
+  background-color: var(--cs-lavender) !important;
+}
+
+.form-control,
+.form-select {
+  border-color: var(--cs-border);
+  border-radius: 10px;
+  padding: 0.6rem 0.9rem;
+  color: var(--cs-text);
+  font-size: 0.95rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--cs-secondary);
+  box-shadow: 0 0 0 3px rgba(118, 80, 232, 0.15);
+}
+
+/* Brand mark */
+.cs-brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  text-decoration: none;
+  font-family: var(--cs-font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--cs-text);
+  white-space: nowrap;
+}
+
+.cs-brand-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--cs-primary), var(--cs-secondary));
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+/* Clean SaaS Card */
+.cs-card {
+  background-color: var(--cs-surface);
+  border: 1px solid var(--cs-border);
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(23, 21, 42, 0.035);
+}
+
+.cs-card-interactive {
+  transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.cs-card-interactive:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(84, 39, 201, 0.08);
+  border-color: #d6ccf5;
+}
+
+/* Landing Top Nav */
+.cs-navbar {
+  background-color: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--cs-border);
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+
+.cs-nav-link {
+  color: var(--cs-text-muted);
+  font-weight: 500;
+  text-decoration: none;
+  padding: 0.35rem 0.25rem;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
+  white-space: nowrap;
+}
+
+.cs-nav-link:hover,
+.cs-nav-link.active {
+  color: var(--cs-primary);
+  border-bottom-color: var(--cs-primary);
+}
+
+/* Landing Hero */
+.cs-hero-section {
+  background: radial-gradient(circle at 88% 18%, rgba(118, 80, 232, 0.14), transparent 46%),
+    linear-gradient(180deg, #ffffff 0%, var(--cs-lavender-soft) 100%);
+  border-bottom: 1px solid var(--cs-border);
+}
+
+.cs-hero-headline {
+  font-size: clamp(2.15rem, 3.8vw, 3.45rem);
+  font-weight: 800;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+.cs-hero-media {
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid var(--cs-border);
+  box-shadow: 0 18px 40px rgba(84, 39, 201, 0.12);
+  background: linear-gradient(135deg, #efeafb, #ffffff);
+}
+
+.cs-hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Soft Icon Tile */
+.cs-icon-tile {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.cs-icon-purple {
+  background-color: var(--cs-lavender);
+  color: var(--cs-primary);
+}
+
+.cs-icon-green {
+  background-color: #e6f6f3;
+  color: var(--cs-success);
+}
+
+.cs-icon-amber {
+  background-color: #fef5e7;
+  color: var(--cs-warning);
+}
+
+.cs-icon-red {
+  background-color: #fdedec;
+  color: var(--cs-error);
+}
+
+/* Auth Split Layout */
+.cs-auth-wrapper {
+  min-height: 100vh;
+  background-color: var(--cs-lavender-soft);
+}
+
+.cs-auth-card {
+  max-width: 980px;
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid var(--cs-border);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 18px 44px rgba(23, 21, 42, 0.08);
+}
+
+.cs-auth-visual {
+  background: linear-gradient(155deg, var(--cs-primary) 0%, var(--cs-secondary) 100%);
+  color: #ffffff;
+  position: relative;
+}
+
+/* Dashboard Shell */
+.cs-app-shell {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--cs-lavender-soft);
+}
+
+.cs-sidebar {
+  width: 256px;
+  flex-shrink: 0;
+  background-color: #ffffff;
+  border-right: 1px solid var(--cs-border);
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.cs-sidebar-nav .nav-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.68rem 1rem;
+  margin-bottom: 0.25rem;
+  border-radius: 10px;
+  color: var(--cs-text-muted);
+  font-weight: 500;
+  font-size: 0.94rem;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+  white-space: nowrap;
+}
+
+.cs-sidebar-nav .nav-link:hover {
+  background-color: var(--cs-lavender-soft);
+  color: var(--cs-primary);
+}
+
+.cs-sidebar-nav .nav-link.active {
+  background-color: var(--cs-lavender);
+  color: var(--cs-primary);
+  font-weight: 600;
+}
+
+.cs-main-area {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.cs-topbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--cs-border);
+  padding: 0.85rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+}
+
+.cs-avatar-img {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--cs-border);
+  background-color: var(--cs-lavender);
+}
+
+/* Progress bars */
+.progress {
+  background-color: #ede9f8;
+  border-radius: 999px;
+  height: 8px;
+}
+
+.progress-bar {
+  background-color: var(--cs-primary);
+  border-radius: 999px;
+}
+
+/* Quiz options */
+.cs-quiz-option {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  width: 100%;
+  text-align: left;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--cs-border);
+  border-radius: 12px;
+  background-color: #ffffff;
+  color: var(--cs-text);
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.cs-quiz-option:hover {
+  border-color: var(--cs-secondary);
+  background-color: var(--cs-lavender-soft);
+}
+
+.cs-quiz-option.selected {
+  border-color: var(--cs-primary);
+  background-color: var(--cs-lavender);
+  font-weight: 600;
+}
+
+.cs-quiz-letter {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background-color: var(--cs-lavender-soft);
+  color: var(--cs-primary);
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cs-quiz-option.selected .cs-quiz-letter {
+  background-color: var(--cs-primary);
+  color: #ffffff;
+}
+
+/* Question nav squares */
+.cs-q-pill {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  border: 1px solid var(--cs-border);
+  background: #ffffff;
+  color: var(--cs-text);
+  font-weight: 600;
+  font-size: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.cs-q-pill.answered {
+  background-color: #e6f6f3;
+  border-color: #b7e4db;
+  color: var(--cs-success);
+}
+
+.cs-q-pill.current {
+  background-color: var(--cs-primary);
+  border-color: var(--cs-primary);
+  color: #ffffff;
+}
+
+/* Segmented tabs */
+.cs-segmented {
+  display: inline-flex;
+  padding: 4px;
+  border-radius: 10px;
+  background-color: var(--cs-lavender-soft);
+  border: 1px solid var(--cs-border);
+  gap: 4px;
+}
+
+.cs-segmented button {
+  border: none;
+  background: transparent;
+  color: var(--cs-text-muted);
+  font-weight: 600;
+  font-size: 0.86rem;
+  padding: 0.42rem 0.9rem;
+  border-radius: 7px;
+  white-space: nowrap;
+}
+
+.cs-segmented button.active {
+  background: #ffffff;
+  color: var(--cs-primary);
+  box-shadow: 0 2px 6px rgba(23, 21, 42, 0.07);
+}
+
+/* Tables */
+.table > :not(caption) > * > * {
+  padding: 0.85rem 1rem;
+  border-bottom-color: var(--cs-border);
+  vertical-align: middle;
+}
+
+.table thead th {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--cs-text-muted);
+  background-color: var(--cs-lavender-soft);
+  border-bottom: 1px solid var(--cs-border);
+}
+
+/* Chart containers */
+.cs-chart-box {
+  position: relative;
+  height: 290px;
+  width: 100%;
+}
+
+/* Semantic text labels (no hue-only signaling) */
+.cs-status-success {
+  color: var(--cs-success);
+  font-weight: 600;
+}
+
+.cs-status-warning {
+  color: var(--cs-warning);
+  font-weight: 600;
+}
+
+.cs-status-error {
+  color: var(--cs-error);
+  font-weight: 600;
+}
+
+@media (max-width: 991.98px) {
+  .cs-sidebar {
+    display: none;
+  }
+  .cs-topbar {
+    padding: 0.75rem 1rem;
+  }
+}

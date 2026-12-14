@@ -1,0 +1,19 @@
+skill_id,skill_name,skill_type,category
+SK01,Python Programming,Technical,Programming
+SK02,SQL,Technical,Database
+SK03,Excel,Technical,Data Tools
+SK04,Power BI,Technical,Data Visualization
+SK05,Statistics,Technical,Mathematics
+SK06,Machine Learning,Technical,AI/ML
+SK07,HTML,Technical,Web Development
+SK08,CSS,Technical,Web Development
+SK09,JavaScript,Technical,Web Development
+SK10,React,Technical,Web Development
+SK11,Cybersecurity Fundamentals,Technical,Security
+SK12,Linux,Technical,Systems
+SK13,Communication,Soft,Communication
+SK14,Problem Solving,Soft,Thinking
+SK15,Teamwork,Soft,Collaboration
+SK16,Critical Thinking,Soft,Thinking
+SK17,Adaptability,Soft,Personal
+SK18,Time Management,Soft,Personal

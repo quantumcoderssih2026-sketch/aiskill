@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CampusSkill AI — Student Skill Assessment & Career Guidance</title>
+    <meta
+      name="description"
+      content="Evaluate technical and soft skills, discover matching career paths, analyze skill gaps, and generate personalized AI learning roadmaps."
+    />
+    <meta property="og:title" content="CampusSkill AI — Student Skill Assessment & Career Guidance" />
+    <meta
+      property="og:description"
+      content="Evaluate technical and soft skills, discover matching career paths, analyze skill gaps, and generate personalized AI learning roadmaps."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="app-root">
+      <div class="d-flex align-items-center justify-content-center min-vh-100">
+        <div class="text-center">
+          <div class="spinner-border text-primary mb-3" role="status">
+            <span class="visually-hidden">Loading CampusSkill AI...</span>
+          </div>
+          <p class="text-muted mb-0">Loading CampusSkill AI...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Global Toast Notification Container -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toast-container" aria-live="polite"></div>
+
+    <!-- Reusable Bootstrap Modal Host -->
+    <div class="modal fade" id="globalModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content border-0 shadow-lg rounded-4">
+          <div class="modal-header border-bottom-0 pb-0 px-4 pt-4">
+            <h5 class="modal-title fw-bold" id="globalModalTitle">Details</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body px-4 py-3" id="globalModalBody"></div>
+          <div class="modal-footer border-top-0 px-4 pb-4 pt-0" id="globalModalFooter"></div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

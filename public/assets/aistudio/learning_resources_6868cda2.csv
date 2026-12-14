@@ -1,0 +1,19 @@
+resource_id,resource_title,resource_url,skill_name,level,resource_type
+LR001,Python for Everybody,https://www.py4e.com/,Python Programming,Beginner,Course
+LR002,Official Python Tutorial,https://docs.python.org/3/tutorial/,Python Programming,Beginner,Documentation
+LR003,SQLBolt,https://sqlbolt.com/,SQL,Beginner,Interactive lessons
+LR004,Microsoft Excel Training,https://support.microsoft.com/excel,Excel,Beginner,Documentation
+LR005,Microsoft Learn: Power BI,https://learn.microsoft.com/power-bi/,Power BI,Beginner,Learning path
+LR006,Khan Academy Statistics,https://www.khanacademy.org/math/statistics-probability,Statistics,Beginner,Course
+LR007,Google Machine Learning Crash Course,https://developers.google.com/machine-learning/crash-course,Machine Learning,Intermediate,Course
+LR008,MDN HTML,https://developer.mozilla.org/en-US/docs/Learn/HTML,HTML,Beginner,Documentation
+LR009,MDN CSS,https://developer.mozilla.org/en-US/docs/Learn/CSS,CSS,Beginner,Documentation
+LR010,JavaScript Guide,https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide,JavaScript,Beginner,Documentation
+LR011,React Learn,https://react.dev/learn,React,Beginner,Documentation
+LR012,Cisco Introduction to Cybersecurity,https://www.netacad.com/courses/introduction-to-cybersecurity,Cybersecurity Fundamentals,Beginner,Course
+LR013,Linux Journey,https://linuxjourney.com/,Linux,Beginner,Tutorial
+LR014,Purdue OWL: Professional Writing,https://owl.purdue.edu/,Communication,Beginner,Reference
+LR015,OpenLearn: Problem Solving,https://www.open.edu/openlearn/,Problem Solving,Beginner,Course
+LR016,Atlassian Team Playbook,https://www.atlassian.com/team-playbook,Teamwork,Beginner,Guide
+LR017,Critical Thinking Web,https://philosophy.hku.hk/think/,Critical Thinking,Beginner,Tutorial
+LR018,MindTools,https://www.mindtools.com/,Time Management,Beginner,Guides
